@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "ui-pause-package-check-srf-bom",
+  "taskId": "ui-pause-tween",
+  "operation": "package-check",
+  "outcome": "fail",
+  "signature": "Existing Assets/Packages/StompyRobot/SRF/StompyRobot.SRF.asmdef BOM rejected by package-check JSON parser"
+}

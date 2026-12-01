@@ -1,0 +1,34 @@
+{
+  "taskId": "ui-pause-tween",
+  "unityVersion": "6000.4.12f1",
+  "package": "com.dreamy.ui",
+  "sourceVersion": "1.1.0 + local changes",
+  "verification": {
+    "editMode": {
+      "status": "Passed",
+      "filter": "Dreamy.UI.Tests.Editor.UITweenPlayerTests",
+      "total": 44,
+      "passed": 44,
+      "failed": 0,
+      "newPauseCases": 16,
+      "artifact": "EditMode.xml",
+      "method": "DOTween.ManualUpdate with scaled delta = 0 and nonzero unscaled delta; Time.timeScale = 0"
+    },
+    "asmdef": "pass; 188 asmdefs parsed",
+    "diffCheck": "pass",
+    "packageCheck": {
+      "status": "fail",
+      "reason": "Existing SRF asmdef BOM rejected by harness JSON parser"
+    }
+  },
+  "limitations": [
+    "No visual PlayMode or device run; clock behavior tested deterministically in EditMode.",
+    "MCP points at army-tactics; used batchmode against dreamy-package-sandbox.",
+    "Project workflow file missing; used installed /home/tutrinh/.codex/docs/agents/dreamy-workflow.md.",
+    "lessons record CLI failed with Cannot read properties of undefined (reading localeCompare); observed failures retained in input JSON files."
+  ],
+  "observedFailures": [
+    "Initial test helper failed to compile because DOTween.isIndependentUpdate is internal; corrected helper and verified with successful run.",
+    "Package-check rejected existing Assets/Packages/StompyRobot/SRF/StompyRobot.SRF.asmdef BOM."
+  ]
+}

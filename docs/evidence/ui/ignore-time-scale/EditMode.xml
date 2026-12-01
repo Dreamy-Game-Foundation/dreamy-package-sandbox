@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="44" result="Passed" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.1530706">
+  <test-suite type="TestSuite" id="1000" name="DreamyTemplateProject" fullname="DreamyTemplateProject" runstate="Runnable" testcasecount="904" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.153071" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1938" name="Dreamy.UI.Editor.Tests.dll" fullname="/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox/Library/ScriptAssemblies/Dreamy.UI.Editor.Tests.dll" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.140998" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3067445" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1939" name="Dreamy" fullname="Dreamy" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.140343" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1940" name="UI" fullname="Dreamy.UI" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.139896" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1941" name="Tests" fullname="Dreamy.UI.Tests" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.139451" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1942" name="Editor" fullname="Dreamy.UI.Tests.Editor" runstate="Runnable" testcasecount="50" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.139007" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1884" name="UITweenPlayerTests" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="44" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.138168" total="44" passed="44" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1900" name="AutoCollection_ExcludesNestedPlayer_AndPrunesDestroyedEffects" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.AutoCollection_ExcludesNestedPlayer_AndPrunesDestroyedEffects" methodname="AutoCollection_ExcludesNestedPlayer_AndPrunesDestroyedEffects" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="755901721" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.021937" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1914" name="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.076274" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1910" name="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Auto,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Auto,False)" methodname="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="890474387" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.035687" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1911" name="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Auto,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Auto,True)" methodname="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="156273210" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.036278" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1912" name="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Manual,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Manual,False)" methodname="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1240688229" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001632" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1913" name="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Manual,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_AnimatesBothChannels_WithDelayAndInputGating(Manual,True)" methodname="CombinedFade_AnimatesBothChannels_WithDelayAndInputGating" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1310895563" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000756" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="ParameterizedMethod" id="1919" name="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.004151" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1915" name="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Auto,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Auto,False)" methodname="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="797690615" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.002020" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1916" name="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Auto,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Auto,True)" methodname="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="484265330" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000341" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1917" name="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Manual,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Manual,False)" methodname="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="589311417" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000267" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1918" name="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Manual,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback(Manual,True)" methodname="CombinedFade_KillStopsMotionAndFade_AndSettlesPlayback" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="998428390" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000247" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1894" name="DelayControl_AppliesShowAndReverseHideDelays_ByHierarchyGroup" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.DelayControl_AppliesShowAndReverseHideDelays_ByHierarchyGroup" methodname="DelayControl_AppliesShowAndReverseHideDelays_ByHierarchyGroup" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="171262729" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001355" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1898" name="ExplicitZeroDelay_OverridesPreset" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.ExplicitZeroDelay_OverridesPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001375" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1896" name="ExplicitZeroDelay_OverridesPreset(Auto)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.ExplicitZeroDelay_OverridesPreset(Auto)" methodname="ExplicitZeroDelay_OverridesPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="945120172" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000460" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1897" name="ExplicitZeroDelay_OverridesPreset(Manual)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.ExplicitZeroDelay_OverridesPreset(Manual)" methodname="ExplicitZeroDelay_OverridesPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="544248368" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000293" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="ParameterizedMethod" id="1890" name="IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001250" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1888" name="IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset(Auto)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset(Auto)" methodname="IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1668526509" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000447" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1889" name="IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset(Manual)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset(Manual)" methodname="IndexDelay_ReplacesConfiguredDelay_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="658765655" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000292" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1899" name="LegacyComponentDelay_IsPreserved_AndNegativeValuesAreClamped" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.LegacyComponentDelay_IsPreserved_AndNegativeValuesAreClamped" methodname="LegacyComponentDelay_IsPreserved_AndNegativeValuesAreClamped" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="101723932" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000345" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1937" name="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.002981" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1933" name="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Auto,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Auto,False)" methodname="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="618197681" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001014" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1934" name="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Auto,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Auto,True)" methodname="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1164939158" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000468" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1935" name="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Manual,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Manual,False)" methodname="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1242784220" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000445" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1936" name="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Manual,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime(Manual,True)" methodname="Pause_ExplicitOverrideCanEnableOrDisableUnscaledTime" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="329514277" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000291" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="ParameterizedMethod" id="1932" name="Pause_PresetControlsShowHideAndDelay" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.006384" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1920" name="Pause_PresetControlsShowHideAndDelay(Auto,0,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,0,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="175027166" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001433" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1921" name="Pause_PresetControlsShowHideAndDelay(Auto,0,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,0,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="582157995" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000334" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1922" name="Pause_PresetControlsShowHideAndDelay(Auto,1,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,1,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1487462835" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000382" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1923" name="Pause_PresetControlsShowHideAndDelay(Auto,1,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,1,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1124792247" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000320" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1924" name="Pause_PresetControlsShowHideAndDelay(Auto,2,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,2,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="324736687" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000330" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1925" name="Pause_PresetControlsShowHideAndDelay(Auto,2,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Auto,2,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="451373904" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000301" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1926" name="Pause_PresetControlsShowHideAndDelay(Manual,0,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,0,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1965633644" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000281" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1927" name="Pause_PresetControlsShowHideAndDelay(Manual,0,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,0,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="596296333" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000289" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1928" name="Pause_PresetControlsShowHideAndDelay(Manual,1,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,1,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="163561139" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000304" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1929" name="Pause_PresetControlsShowHideAndDelay(Manual,1,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,1,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1042398555" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000284" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1930" name="Pause_PresetControlsShowHideAndDelay(Manual,2,False)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,2,False)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1044334815" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000290" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1931" name="Pause_PresetControlsShowHideAndDelay(Manual,2,True)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Pause_PresetControlsShowHideAndDelay(Manual,2,True)" methodname="Pause_PresetControlsShowHideAndDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="420111208" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000298" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-suite type="ParameterizedMethod" id="1887" name="Playback_RespectsPresetShowAndHideDelay" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Playback_RespectsPresetShowAndHideDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001435" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1885" name="Playback_RespectsPresetShowAndHideDelay(Auto)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Playback_RespectsPresetShowAndHideDelay(Auto)" methodname="Playback_RespectsPresetShowAndHideDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1871357237" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000607" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1886" name="Playback_RespectsPresetShowAndHideDelay(Manual)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Playback_RespectsPresetShowAndHideDelay(Manual)" methodname="Playback_RespectsPresetShowAndHideDelay" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="2025331609" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000236" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1901" name="RebuildCache_KillsPlaybackOfRemovedManualTarget" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.RebuildCache_KillsPlaybackOfRemovedManualTarget" methodname="RebuildCache_KillsPlaybackOfRemovedManualTarget" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1968676964" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.004217" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1909" name="Reset_AssignsResourcePreset_ForEveryComponent" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.003861" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1902" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenMoveFade,MoveFade)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenMoveFade,MoveFade)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1368211386" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001050" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1903" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenScaleFade,ScaleFade)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenScaleFade,ScaleFade)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1483685321" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000296" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1904" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenScale,Scale)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenScale,Scale)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="507447587" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000269" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1905" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenFade,Fade)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenFade,Fade)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1985517810" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000357" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1906" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenMove,Move)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenMove,Move)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="778897964" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000354" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1907" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenRotate,Rotate)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenRotate,Rotate)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="720697593" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000271" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1908" name="Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenSize,Size)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.Reset_AssignsResourcePreset_ForEveryComponent(Dreamy.UI.UITweenSize,Size)" methodname="Reset_AssignsResourcePreset_ForEveryComponent" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1848975204" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000307" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                </test-suite>
+                <test-case id="1895" name="SlotAwake_RecalculatesDelaysForNewSlot" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.SlotAwake_RecalculatesDelaysForNewSlot" methodname="SlotAwake_RecalculatesDelaysForNewSlot" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1047010336" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000599" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-suite type="ParameterizedMethod" id="1893" name="SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.001261" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                  <properties />
+                  <test-case id="1891" name="SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset(Auto)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset(Auto)" methodname="SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="2050672859" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000428" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                  </test-case>
+                  <test-case id="1892" name="SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset(Manual)" fullname="Dreamy.UI.Tests.Editor.UITweenPlayerTests.SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset(Manual)" methodname="SlotDelay_AppliesToInactiveDescendants_AndClearRestoresPreset" classname="Dreamy.UI.Tests.Editor.UITweenPlayerTests" runstate="Runnable" seed="1597054151" result="Passed" start-time="2026-12-01 09:37:11Z" end-time="2026-12-01 09:37:11Z" duration="0.000242" asserts="0">
+                    <properties>
+                      <property name="retryIteration" value="0" />
+                      <property name="repeatIteration" value="0" />
+                    </properties>
+                    <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: /home/tutrinh/.config/unity3d/DefaultCompany/DreamyTemplateProject/TestResults.xml
+]]></output>
+                  </test-case>
+                </test-suite>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

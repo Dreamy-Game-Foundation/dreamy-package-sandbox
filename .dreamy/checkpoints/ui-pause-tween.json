@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-pause-tween",
+  "status": "complete",
+  "objective": "Opt-in unscaled show/hide tween playback for pause UI in Auto and Manual modes",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/ignore-time-scale/verification.json"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-1.2.0-publish",
+  "status": "complete",
+  "objective": "Publish UI 1.2.0 and sandbox MCP migration documentation/dependencies",
+  "nextAction": null,
+  "uiCommit": "c97753e",
+  "uiTag": "v1.2.0",
+  "verification": "docs/evidence/ui/ignore-time-scale/ivanmurzak-mcp/release-tests.json",
+  "sandboxRemoteBase": "defe046"
+}

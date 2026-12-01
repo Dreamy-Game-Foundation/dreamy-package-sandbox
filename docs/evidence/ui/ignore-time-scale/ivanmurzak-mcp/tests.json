@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "command": "run-tool",
+  "data": {
+    "tool": "tests-run",
+    "result": {
+      "status": "success",
+      "structured": {
+        "result": {
+          "Summary": {
+            "Status": "Passed",
+            "TotalTests": 44,
+            "PassedTests": 44,
+            "FailedTests": 0,
+            "SkippedTests": 0,
+            "Duration": "00:00:02.2124850"
+          },
+          "Results": []
+        }
+      }
+    },
+    "editor": {}
+  },
+  "errors": [],
+  "warnings": []
+}

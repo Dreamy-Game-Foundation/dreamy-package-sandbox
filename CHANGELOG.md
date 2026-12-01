@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### 2026-12-01 — Dreamy UI 1.2.0 và IvanMurzak MCP
+
+- Upgrade Dreamy UI to 1.2.0: opt-in unscaled tween playback for pause UI with Auto/Manual overrides, show/hide delays, stagger and combined effects. Preserve existing scaled defaults.
+- Replace Coplay MCP with IvanMurzak Unity MCP 1.17.0 through OpenUPM; synchronize lockfile/registry settings and include restored NuGet dependencies.
+- Document sandbox-local connection settings and retain fresh MCP receipts: 44/44 tween EditMode tests passed on Unity 6000.4.12f1. No visual PlayMode/device claim.
+
+
 ### 2026-11-06 — Debugger landscape layout 0.1.2
 
 - Use compact full-screen-anchored HUD without safe-area insets or DPI boosting, retaining a separate minimum-48px transparent grip target.

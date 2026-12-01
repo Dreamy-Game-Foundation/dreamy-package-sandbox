@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-mcp-migration",
+  "status": "complete",
+  "objective": "Replace Coplay package with IvanMurzak MCP and recheck pause UI tweens",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/ignore-time-scale/ivanmurzak-mcp/README.md"
+}

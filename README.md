@@ -4,6 +4,14 @@
 `LocalPackages/`. Unity Package Manager tham chiếu chúng bằng đường dẫn local
 trong `Packages/manifest.json`, nên cần khởi tạo submodule trước khi mở project.
 
+## UI 1.2.0 và Unity MCP — 2026-12-01
+
+Dreamy UI **1.2.0** thêm **Ignore Time Scale** trong preset và override Auto/Manual để Show/Hide, delay/stagger, MoveFade/ScaleFade vẫn chạy khi `Time.timeScale = 0`. Mặc định tắt; asset hiện có giữ hành vi scaled time. Xem [README UI](LocalPackages/com.dreamy.ui/README.md).
+
+Sandbox thay Coplay bằng `com.ivanmurzak.unity.mcp` **1.17.0** (OpenUPM), plugin dùng local server 9.6.5. CLI 1.14.3 đang cài đã gọi thành công endpoint HTTP; cài CLI tương ứng khi thiết lập máy mới. Unity tự restore dependency NuGet vào `Assets/Plugins/NuGet`. Trong **Window → AI Game Dev**, chọn **Custom**, dùng `http://127.0.0.1:29032`, bật keep connected/server running; MCP client dùng `http://127.0.0.1:29032/mcp`. Cấu hình UserSettings và cấu hình agent là local theo máy, không chứa trong Git; trên máy khác cần thiết lập lại hoặc chọn cổng riêng. Trước thao tác luôn xác nhận `editor.projectPath` là sandbox.
+
+MCP mới đã chạy lại **44/44 test tween EditMode**; chưa kiểm tra trực quan PlayMode/device. [Kết quả và lệnh kiểm tra](docs/evidence/ui/ignore-time-scale/ivanmurzak-mcp/README.md).
+
 ## Tutorial 0.3.0 — 2026-11-16
 
 Tutorial nâng từ 0.2.0 lên **0.3.0**: sửa pending checkpoint/retry qua reopen/pause, thêm gameplay/condition bridge, input scopes, diagnostics/events và mẫu tích hợp nhiều thể loại game. Service/view interface, save schema và GUID hiện có được giữ nguyên. Bắt đầu tại [Tutorial quick start](LocalPackages/com.dreamy.feature.tutorial/README.md) hoặc [hướng dẫn mở rộng](LocalPackages/com.dreamy.feature.tutorial/Documentation~/extensibility-0.3.md).

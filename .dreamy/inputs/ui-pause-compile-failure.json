@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "ui-pause-test-dotween-field-access",
+  "taskId": "ui-pause-tween",
+  "operation": "unity",
+  "outcome": "fail",
+  "signature": "CS1061 Tween.isIndependentUpdate is not public in installed DOTween; test helper corrected to reflect internal clock flag"
+}

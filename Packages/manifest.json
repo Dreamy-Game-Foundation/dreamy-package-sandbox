@@ -19,16 +19,18 @@
     "com.dreamy.editor-tools"
   ],
   "dependencies": {
-    "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
     "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
     "com.demigiant.dotween": "https://github.com/grashaar/DOTween.git",
     "com.dreamy.assets": "file:../LocalPackages/com.dreamy.assets",
     "com.dreamy.audio": "file:../LocalPackages/com.dreamy.audio",
+    "com.dreamy.connectivity": "file:../LocalPackages/com.dreamy.connectivity",
     "com.dreamy.core": "file:../LocalPackages/com.dreamy.core",
     "com.dreamy.dataconfig": "file:../LocalPackages/com.dreamy.dataconfig",
     "com.dreamy.datasave": "file:../LocalPackages/com.dreamy.datasave",
+    "com.dreamy.debugger": "file:../LocalPackages/com.dreamy.debugger",
     "com.dreamy.editor-tools": "file:../LocalPackages/com.dreamy.editor-tools",
     "com.dreamy.feature": "file:../LocalPackages/com.dreamy.feature",
+    "com.dreamy.feature.battle-pass": "file:../LocalPackages/com.dreamy.feature.battle-pass",
     "com.dreamy.feature.daily-reward": "file:../LocalPackages/com.dreamy.feature.daily-reward",
     "com.dreamy.feature.economy": "file:../LocalPackages/com.dreamy.feature.economy",
     "com.dreamy.feature.lucky-wheel": "file:../LocalPackages/com.dreamy.feature.lucky-wheel",
@@ -40,6 +42,8 @@
     "com.dreamy.feedback": "file:../LocalPackages/com.dreamy.feedback",
     "com.dreamy.localization": "file:../LocalPackages/com.dreamy.localization",
     "com.dreamy.ui": "file:../LocalPackages/com.dreamy.ui",
+    "com.ivanmurzak.unity.mcp": "1.17.0",
+    "com.thunderpunch.debugger": "file:../LocalPackages/com.thunderpunch.debugger-rebrand",
     "com.unity.addressables": "2.9.1",
     "com.unity.ai.navigation": "2.0.13",
     "com.unity.collab-proxy": "2.12.4",
@@ -88,10 +92,16 @@
     "com.unity.modules.video": "1.0.0",
     "com.unity.modules.vr": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
-    "com.unity.modules.xr": "1.0.0",
-    "com.dreamy.connectivity": "file:../LocalPackages/com.dreamy.connectivity",
-    "com.dreamy.feature.battle-pass": "file:../LocalPackages/com.dreamy.feature.battle-pass",
-    "com.dreamy.debugger": "file:../LocalPackages/com.dreamy.debugger",
-    "com.thunderpunch.debugger": "file:../LocalPackages/com.thunderpunch.debugger-rebrand"
-  }
+    "com.unity.modules.xr": "1.0.0"
+  },
+  "scopedRegistries": [
+    {
+      "name": "package.openupm.com",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.ivanmurzak",
+        "extensions.unity"
+      ]
+    }
+  ]
 }

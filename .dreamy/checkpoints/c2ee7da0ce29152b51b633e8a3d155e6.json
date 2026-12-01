@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phone-ui-polish",
+  "status": "complete",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/PresentationAssets.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/MobileMenuController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/DebugPanelRoot.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/ScreenshotTabController.cs"
+  ],
+  "sourceFingerprint": "2e9cdc2979787bf81b4314f5146595aa8f50f71a8b009a485dc9421cab6ca5e0",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Polish Performance and Screenshot controls, dropdowns, copy icons and safe-area layout on the current phone Simulator.",
+  "nextAction": "Phone polish complete. Full regression 118/118, safe-area follow-up 86/86, final surface 62/62. Plan updated. Broader redesign continues with Console/Hierarchy concept acceptance and physical device QA.",
+  "updatedAt": "2026-11-28T13:02:38.067Z"
+}

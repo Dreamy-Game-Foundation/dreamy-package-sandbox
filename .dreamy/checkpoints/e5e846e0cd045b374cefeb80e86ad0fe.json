@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-ui-redesign-implementation",
+  "status": "active",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/README.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/CHANGELOG.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DebuggerWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Assets/ThunderPunchDebugger/UI/Prefabs/DebugPanel.prefab",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Prefabs/ScreenshotHoldFeedback.prefab"
+  ],
+  "sourceFingerprint": "a413f7f4b67d22e78f6d5f029d1f1981f80863127bba029d2a58cfbcc06a0b90",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Complete ThunderPunch Runtime and Editor UI phases on the consolidated package",
+  "nextAction": "Windows QA passed. Resume demo text, Light skin, performance baseline and mobile after storage recovery. Unity 6000.0 executable, devices and distribution rights evidence remain pending.",
+  "updatedAt": "2026-11-28T11:37:38.432Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-console-hierarchy",
+  "status": "complete",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/ConsoleTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/MobileMenuController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/SceneInspection/SceneTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/VisualThemeTests.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/SceneInspectionUiTests.cs"
+  ],
+  "sourceFingerprint": "b67cccad04d141a4a1919c2cc91b4e89bb89bfcf8ecd49f176a23833d5224d57",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Implement the approved Console and Hierarchy layout revision and verify phone portrait/landscape.",
+  "nextAction": "Layout revision done. 65/65 regression and 3/3 final action checks. Simulator portrait/landscape reviewed. Editor restored to Edit Mode. Plan retains physical keyboard/touch and same-fixture state matrix; continue other tab visual acceptance.",
+  "updatedAt": "2026-12-01T14:18:16.799Z"
+}

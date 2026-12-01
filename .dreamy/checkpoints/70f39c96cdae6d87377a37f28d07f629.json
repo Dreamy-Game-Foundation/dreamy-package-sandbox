@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase4",
+  "status": "active",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/ScreenshotTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/BugReportTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/ScreenshotModeTests.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs"
+  ],
+  "sourceFingerprint": "6bbbba850567787db0cb53e13cb5b560447d88522d0cb7a55cd76019d623d9fe",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Finish Screenshot preview/storage and Bug Report state UI with responsive verification",
+  "nextAction": "Implementation/isolated tests and visual review finished (27/27, final report 3/3, preview 2/2). Recheck Simulator after main Editor recovery; do not force close unsaved state. Gallery/Share and full state matrix remain open.",
+  "updatedAt": "2026-12-01T15:07:57.295Z"
+}

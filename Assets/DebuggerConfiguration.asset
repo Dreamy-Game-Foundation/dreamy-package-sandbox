@@ -32,7 +32,7 @@ MonoBehaviour:
   PreferenceRevision: 1
   InitialHud: 0
   ShowCornerTrigger: 1
-  TapPosition: 0
+  TapPosition: 2
   InitialHudPosition: 0
   HudOffset: {x: 12, y: 12}
   HudScale: 1
@@ -52,7 +52,7 @@ MonoBehaviour:
   LowFpsCooldown: 60
   ScreenshotRestoreKey: 289
   ScreenshotCaptureKey: 0
-  ScreenshotOutputSubdirectory:
+  ScreenshotOutputSubdirectory: 
   ScreenshotRestoreTouchHoldSeconds: 1
   ReportingMode: 2
   AutoReportErrors: 1

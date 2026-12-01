@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-commit-pull-restart",
+  "status": "active",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/ScreenshotTabController.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json"
+  ],
+  "sourceFingerprint": "1925287e84fd237efc4d9cbd6c2dbb0d62575392979adcca29b0e7e141391136",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Commit debugger UI, pull remote main, restart Unity and verify IvanMurzak MCP",
+  "nextAction": "Commit/pull/restart completed. Verify MCP2 after concurrent upgrade finishes; initial1.17 read passed, current2.0 connection unverified. Task-owned9.6.5 server stopped to avoid port conflict. Preserve concurrent staged edits.",
+  "updatedAt": "2026-12-01T15:29:35.975Z"
+}

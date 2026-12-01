@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-ui-redesign-implementation",
+  "status": "active",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DebuggerWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/ScreenshotWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/InfoTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs"
+  ],
+  "sourceFingerprint": "67d4ad29d5d9579c36bf897d332355ecde276f7db1e6e031e87d3210aa934b10",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Complete ThunderPunch Runtime and Editor UI phases on the consolidated package",
+  "nextAction": "Native Access/Performance/Layout and Screenshot UI plus System Info reflow verified. Continue acceptance for Editor Screenshot in Play Mode, light skin and device checks. Installed Unity 6000.0 folder has no executable.",
+  "updatedAt": "2026-11-27T17:23:41.165Z"
+}

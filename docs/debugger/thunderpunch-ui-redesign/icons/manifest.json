@@ -1,0 +1,201 @@
+{
+  "upstream": "https://github.com/tabler/tabler-icons",
+  "version": "3.34.1",
+  "commit": "e8fcec66034d15fa893d4d3c740e584f8518ed44",
+  "license": "MIT",
+  "licenseFile": "LICENSE.txt",
+  "licenseSource": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/LICENSE",
+  "licenseSha256": "d5a3f948ae5cb95bfc4d2f767ef2bf6a778815b0ddb2d1c48037744cf636518e",
+  "conversion": "Resvg 2.6.2, replace currentColor with white, 48x48 RGBA transparent. SVG sources preserved byte-for-byte.",
+  "assets": [
+    {
+      "name": "console",
+      "upstream": "terminal-2",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/terminal-2.svg",
+      "svg": "svg/console.svg",
+      "svgSha256": "e45a5270afd87777284d6d58bda9d8e26b6a7b72ab859ecc5e4f3c7cd800ec02",
+      "png": "png/console.png",
+      "pngSha256": "80fefa51afac17a11e28f19cb675aa885726793301f7c12330dc8382dc8c9317"
+    },
+    {
+      "name": "hierarchy",
+      "upstream": "hierarchy-2",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/hierarchy-2.svg",
+      "svg": "svg/hierarchy.svg",
+      "svgSha256": "654274167ce4e4c42b004be07db46f2b407e735bca467ebd5c0d42b3d1159f67",
+      "png": "png/hierarchy.png",
+      "pngSha256": "0d879073a53de82fbece263894f0ae8f0a498a567e5a08df6854e3a3ef01e645"
+    },
+    {
+      "name": "cheats",
+      "upstream": "adjustments-horizontal",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/adjustments-horizontal.svg",
+      "svg": "svg/cheats.svg",
+      "svgSha256": "bf18075fdfb84e6ac616fe512e13f7aae4c3f4b5a1e523408a66c8eb6ee0c79a",
+      "png": "png/cheats.png",
+      "pngSha256": "704aaa374ee47369ab8f4d1f515aca676fba821901080d196053447de2cd5082"
+    },
+    {
+      "name": "performance",
+      "upstream": "activity",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/activity.svg",
+      "svg": "svg/performance.svg",
+      "svgSha256": "4576d151bf292dd67333cf0c96cfc626dba10a594098877f3b70ce92d6246668",
+      "png": "png/performance.png",
+      "pngSha256": "f13c19d48f4a9a7872d62fb1fc4e5df1041824d1381c4117c8d2bb18aaeb7ceb"
+    },
+    {
+      "name": "system-info",
+      "upstream": "device-desktop",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/device-desktop.svg",
+      "svg": "svg/system-info.svg",
+      "svgSha256": "be05c34d7226f65aaf896f5e5b02a3e6ee60b3d2bef5cd375ee15b4be1e6779e",
+      "png": "png/system-info.png",
+      "pngSha256": "0a608dd00e01d9cc664e4ce0ffa552b1aebf52bbb320e27eae3943911e3e4fb4"
+    },
+    {
+      "name": "screenshot",
+      "upstream": "camera",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/camera.svg",
+      "svg": "svg/screenshot.svg",
+      "svgSha256": "c6a21e43cc3b7819d8648fc5d440375e689b24926fc3465e3b015e89f5347074",
+      "png": "png/screenshot.png",
+      "pngSha256": "8ff08988a8df8a35618a6f4a6cd7eab95b1368ffdea403406d283113b8ed6f57"
+    },
+    {
+      "name": "bug-report",
+      "upstream": "bug",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/bug.svg",
+      "svg": "svg/bug-report.svg",
+      "svgSha256": "f21cce60966142757241bf7724dc016a82adbe1d9f0ada8df46b152238188f9a",
+      "png": "png/bug-report.png",
+      "pngSha256": "bea1ba010a1fc90fd17ba9a116a60dd40edf4c6c138a9baff1555d052f6a6b9d"
+    },
+    {
+      "name": "menu",
+      "upstream": "menu-2",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/menu-2.svg",
+      "svg": "svg/menu.svg",
+      "svgSha256": "73f96e4a42a45e666b5288cc65ace689e977c4080abf6af3249a0e015bb493f9",
+      "png": "png/menu.png",
+      "pngSha256": "b89a6760009c579a0e4334253528c1fb3fe9482316001b93b2284e5b9f48f1f4"
+    },
+    {
+      "name": "close",
+      "upstream": "x",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/x.svg",
+      "svg": "svg/close.svg",
+      "svgSha256": "f443b1f763bd3dc0f867c0a6d721b6e1f5ef79a6886e67d937ec05c60b170e16",
+      "png": "png/close.png",
+      "pngSha256": "4e83a59aa354dbee9d61015853f81cd1b04b446c1d5d4f395fc32a46d84ed018"
+    },
+    {
+      "name": "back",
+      "upstream": "arrow-left",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/arrow-left.svg",
+      "svg": "svg/back.svg",
+      "svgSha256": "3e3c41851f63f61cdb9719d27eb72927d630f1201f8a6646dae2c9082edbf0a6",
+      "png": "png/back.png",
+      "pngSha256": "daae2df0cffb75045681cc0c6e2a51cb6846a9950f1a84da140deb3af10e9f4d"
+    },
+    {
+      "name": "search",
+      "upstream": "search",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/search.svg",
+      "svg": "svg/search.svg",
+      "svgSha256": "383fab23bc3ce760f47be13a055f28256a68469fb4cf9d8ca33fcb09bcd53f51",
+      "png": "png/search.png",
+      "pngSha256": "69ef5818934bf0781e7b6608c3a20bb79df4d56d17176fddf118c0a58b49aaf3"
+    },
+    {
+      "name": "pin",
+      "upstream": "pin",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/pin.svg",
+      "svg": "svg/pin.svg",
+      "svgSha256": "7bf6daad8a5374570b82e020fcca8eda868b5943eea9d838ba6d30ff39d3d119",
+      "png": "png/pin.png",
+      "pngSha256": "9f9f2ca2829e9474877e8f933607c22d8a5d7bda351620b82294856abc95a3fd"
+    },
+    {
+      "name": "copy",
+      "upstream": "copy",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/copy.svg",
+      "svg": "svg/copy.svg",
+      "svgSha256": "132cf3188f6f7b9c4f44c4fcf937c026dd7eea19cb8e4670c125863b904ec29d",
+      "png": "png/copy.png",
+      "pngSha256": "707660b842e23a1274efde5bc79d481ba664e3c24211275f4e3af9423686e48b"
+    },
+    {
+      "name": "open-in-scene",
+      "upstream": "focus-2",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/focus-2.svg",
+      "svg": "svg/open-in-scene.svg",
+      "svgSha256": "164c23d2f4372732321fd9e30161118825596afbc8b8a0f18a2d0f9e8232f78d",
+      "png": "png/open-in-scene.png",
+      "pngSha256": "def4c2d8452816b1b74252fb329733b04af47b8870ce923e9e8583973cb2b836"
+    },
+    {
+      "name": "expand-right",
+      "upstream": "chevron-right",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/chevron-right.svg",
+      "svg": "svg/expand-right.svg",
+      "svgSha256": "00e81f3a02f69089a08d5021086bf9ac1464f4ba514773908f66f777dbf9adb0",
+      "png": "png/expand-right.png",
+      "pngSha256": "4cc30a7598091440a2165ddafe9d8c9bc94782b85a754aeaf9529ed175a1a7dd"
+    },
+    {
+      "name": "expand-down",
+      "upstream": "chevron-down",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/chevron-down.svg",
+      "svg": "svg/expand-down.svg",
+      "svgSha256": "a095650d385a333f147922ac05374bc17a5014bc1249f06d98f7114330b28a21",
+      "png": "png/expand-down.png",
+      "pngSha256": "0e7b2deb4ea0b10bc069935f7598670a1cd129b165556efb571fde45aba67550"
+    },
+    {
+      "name": "object",
+      "upstream": "box",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/box.svg",
+      "svg": "svg/object.svg",
+      "svgSha256": "bb20f0c3bf7afeca84111cb99feab5ce8c81c0ac3d82c8ddcf4a7445240d2ce0",
+      "png": "png/object.png",
+      "pngSha256": "5fa6b5c60ff9be2a85c70046d6bf7dbc271019d2e892deea124f2f31537f967c"
+    },
+    {
+      "name": "info",
+      "upstream": "info-circle",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/info-circle.svg",
+      "svg": "svg/info.svg",
+      "svgSha256": "4ec9a20592f2de6ae26dd315885ce7419a9b0bd8bcafee7c1276b773fae4cc67",
+      "png": "png/info.png",
+      "pngSha256": "746cebd8cb4bac3334b298d4f7b4afce1aa0b24685196015218b74e65c3ec63f"
+    },
+    {
+      "name": "warning",
+      "upstream": "alert-triangle",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/alert-triangle.svg",
+      "svg": "svg/warning.svg",
+      "svgSha256": "831c9ac434a14b8e8855775810cd971cff0457330010a4c3c81f74233dbee5ff",
+      "png": "png/warning.png",
+      "pngSha256": "dfeed46b405b037f8e1b9fb9741ca6765a6ed47d562bb287720eddb22f64e903"
+    },
+    {
+      "name": "error",
+      "upstream": "circle-x",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/circle-x.svg",
+      "svg": "svg/error.svg",
+      "svgSha256": "e9942ba5ec60cccabd09921f35a36d33d6ebee6bb2691d9118c599b585161d1e",
+      "png": "png/error.png",
+      "pngSha256": "a997bed459eea34b8032eddca8770badfe388a74cc01e8d07fdbd260c8b08143"
+    },
+    {
+      "name": "success",
+      "upstream": "circle-check",
+      "source": "https://github.com/tabler/tabler-icons/blob/e8fcec66034d15fa893d4d3c740e584f8518ed44/icons/outline/circle-check.svg",
+      "svg": "svg/success.svg",
+      "svgSha256": "f0f158c6028e8de9560c183971f31c5c22bc31c073c5c7bc600cb93d1099a541",
+      "png": "png/success.png",
+      "pngSha256": "a97ea58f046590646af8aeadebb7e90a6f860234435e7482c175a0df2cfe7435"
+    }
+  ]
+}

@@ -211,7 +211,7 @@ Sandbox duy trì một checkout ThunderPunch tại `LocalPackages/com.thunderpun
 
 - [x] Compile và chạy toàn bộ EditMode/PlayMode trong clean consumer. Kiểm diff của hai prefab đã chỉnh màu và đối chiếu GUID, fileID, tham chiếu cùng .meta.
 - [ ] Hoàn tất kiểm scene override và ca kiểm callback trùng qua nhiều lần mở cửa sổ.
-- [ ] Chạy luồng QA từ đầu đến cuối trên fixture. Mở khóa → lọc log → chọn object → dùng cheat → bật HUD → capture PNG → lưu report local → thử retry bằng fake transport → relock. Lặp các nhánh hủy và quay lại gameplay.
+- [x] Chạy luồng QA từ đầu đến cuối trên fixture. Mở khóa → lọc log → chọn object → dùng cheat → bật HUD → capture PNG → lưu report local → thử retry bằng fake transport → relock. Lặp các nhánh hủy và quay lại gameplay.
 - [ ] Dùng ma trận dưới để kiểm cả bảy tab, modal, dock/HUD và Editor. So ảnh thật với concept về thông tin, thứ bậc, focus, màu, density và thao tác. Ghi sai khác có chủ đích.
 - [ ] Đo lại bằng cùng fixture và điều kiện Phase 0. So p95, GC, batches, Canvas rebuild và số row live. Điều tra phần vượt ngưỡng đã chốt và đo lại sau khi sửa.
 - [x] Chạy Windows x64 Development và Release smoke từ gói QA nội bộ. Xác nhận vào Console sau khi nhập PIN ở Development và xác nhận startup payload vắng trong build Release với cấu hình mặc định.
@@ -409,7 +409,8 @@ Next layout slice: Phase 4 Screenshot preview/storage and Bug Report empty/pendi
 - [x] Export feedback uses the status line and preserves image metadata. Save/Share remain capability-dependent and require a capture. Storage actions share a 40-unit row; Delete all retains confirmation, cancellation and existing owned-file restrictions.
 - [x] Saved report rows separate the message from delivery status. Sending updates without rebuilding the report array. Local, Pending, Sending, Failed and Sent use the existing destination/delivery authority. Empty history hides irrelevant navigation and saved-report actions. The selected summary no longer repeats the row message.
 - [x] Add regression coverage for empty/captured preview binding through portrait and short-landscape transitions, live report states and empty actions. Report fixtures use fake controls; no report is sent to an external endpoint.
-- [ ] Recheck this revision in the phone Simulator after the main Editor recovers. Physical Gallery/Share, real endpoint delivery and the full state-by-orientation screenshot matrix remain open.
+- [x] Recheck Screenshot empty/captured/View and Bug Report empty/local/pending/sending/failed/sent in the phone Simulator after Editor recovery.
+- [ ] Physical Gallery/Share, real endpoint delivery and the remaining Screenshot pending/error/cancel screenshot matrix remain open.
 
 Sequential PlayMode receipts: `phase4-report-states.xml` passed 1/1; `phase4-capture.xml` passed 26/26; `phase4-accepted.xml` passed 27/27 on Unity 6000.4.12f1 with OpenGL Core. The final selected-summary cleanup passes 3/3 in `phase4-report-final.xml`. The subsequent preview-minimum correction passes 2/2 in `phase4-preview-final.xml`. Do not add these counts together. Relevant CRLF-aware diff checks pass.
 
@@ -420,3 +421,241 @@ Actual rendered fixtures are under `phase4-accepted/` and `phase4-report-final/`
 Observed visual correction: the empty preview initially remained 190 units high even with preferredHeight=112 because the prefab retained minHeight=190. The controller now updates both minimum and preferred height. The regression measures the rendered rectangle, including hidden-tab/reflow transitions.
 
 Final source-bound visual review: `3597c06a-0eca-4d53-907e-952e0a9fef25`, with inspected empty/captured portrait previews and sent-portrait/failed-landscape report fixtures. Implementation and isolated checks for this slice are complete; phone Simulator acceptance remains blocked by the busy main Editor. No test consumer is running in the background.
+
+### Phase 4 Simulator acceptance with IvanMurzak MCP 2.0.0 - 2026-12-01
+
+- [x] Recover live Editor inspection through unity-mcp-cli 2.0.0, plugin 2.0.0 and server 9.7.0. Confirm the exact sandbox, Unity 6000.4.12f1, BootstrapScene and clean Edit Mode state.
+- [x] Remove the empty Screenshot review-action row. It reserved 56 UI units with both buttons hidden. The existing 112-unit empty preview and captured120-220-unit preview limits remain.
+- [x] Capture an actual 1284x2778 PNG in the iPhone 13 Pro Max Simulator, bind its 237x512 thumbnail and open View. Rotate to 2778x1284; retain the two-pane workspace and scroll to the 40-unit View action. Inspect the actual renders with the debugger CanvasScaler at ConstantPixelSize 3.5.
+- [x] Exercise Delete all confirmation and Cancel without deleting existing screenshots. Remove only the exact PNG created by this QA capture after stopping Play Mode.
+- [x] Keep the report form/history at 7:5 when wide. Use finite initial preferred widths and update them from the actual viewport; message/action intrinsic widths no longer change the pane ratio. Clamp row messages inside their rectangle above delivery status.
+- [x] Inspect all 12 actual Simulator renders: empty, saved locally, pending, sending, failed and sent, in portrait and landscape. The history column remains 292.14 UI units wide, or 40.97% of the 713.14-unit workspace including its gap, across every landscape state. The delegates are temporary fake controls, restored in finally; no report is submitted to an external destination.
+- [x] Restore the loading Canvas, original Simulator size/portrait and project scene. Final MCP receipt confirms isPlaying=false, isCompiling=false and BootstrapScene.isDirty=false. Capture helpers and test requests have finished.
+
+Fresh focused Play Mode verification is `phase4-mcp2/tests-finite-result.json`: 4 passed, 0 failed. It covers empty/captured preview actions and sizing, fixed report footer reachability, history width through 713x367 / 852x393 / 393x852 transitions, finite viewport geometry, row text containment and live delivery states. This is a targeted regression, not a new full-suite/device pass. Targeted CRLF-aware diff checks pass.
+
+The first matrix exposed the narrow/changing history column and overflowing message. An intermediate zero-preferred-width approach produced NaN layout dimensions in the actual Simulator; those images are excluded under `excluded-invalid-layout/`. The final controller uses positive initial widths and viewport-derived preferred widths, followed by the successful 4-test receipt and a fresh 12-image matrix in `report-states-finite-receipt.json`. Earlier fixture failures with an open Simulator are retained: closing the Simulator during synthetic viewport tests avoids applying the simulated notch to an unrelated RenderTexture viewport; it is reopened for separate native-window review. These intermediate receipts are not acceptance results.
+
+Images and receipts remain under `.dreamy/visual-review/runtime/thunderpunch-ui-next/phase4-mcp2/`. Current report images use `report-portrait-` and `report-landscape-`; rejected earlier images remain in `report-before/` and `excluded-invalid-layout/`. Screenshot images use `screenshot-portrait-empty-final`, `screenshot-portrait-captured`, `screenshot-portrait-view`, `screenshot-landscape-captured` and `screenshot-landscape-view-actions`. The screenshot render source did not change during the report-only width correction.
+
+Still open: physical touch/keyboard, native Gallery/Share, real delivery and offline-reconnect integration, Screenshot pending/error/cancel visual states and the broader device/performance matrix. Next presentation slice is Phase 5 Editor General/Reports and remaining native-field/Undo/binding acceptance. No art generation was required.
+
+Source-bound visual runs: Screenshot `06de0f3c-f633-4ab0-99cd-5a4ba21dc788`; Bug Report `420db4d9-0de0-45d8-9a3a-1a4edd33e5b9`. Both are finalized.
+
+### Phase 5 General / Local Reports / Layout slice - 2026-12-01
+
+- [x] Keep the fixed 500x460 utility window and all six navigation tabs visible. No logo, configuration selector or new framework was added.
+- [x] Expose Capture errors and Attach screenshots as serialized native fields in General. Shorten Required Taps to Tap count. The existing access and HUD fields remain.
+- [x] Replace the three-step Local Only guide with one local-storage caption and two report controls. Advanced report options and developer tools remain collapsed initially; their foldout state is serialized with the window.
+- [x] Move screenshot restore/capture keys, hold duration and output folder into a native Screenshot controls foldout in Layout. Preserve serialized property paths, existing field attributes and Undo behavior.
+- [x] Verify General writeback, Undo/Redo, Layout field placement and serialized foldout state using a temporary in-memory configuration. No project configuration or scene is saved by the fixture.
+- [x] Inspect actual General, Reports Local Only, Layout collapsed and Layout expanded/scrolled renders at dark skin / 150% DPI. All six tab bounds fit the 500x460 window. Vertical scrolling exposes all screenshot fields.
+- [ ] Complete light skin / 100% DPI, Direct QA visual and cancellation states, missing-configuration creation dialog and actual domain-reload/save-reload acceptance. These do not inherit a pass from the targeted tests.
+
+Fresh MCP 2.0.0 EditMode receipt: `phase5/tests-final-result.json` passes 36/36 ReportSetupTests, including the new native-field regression. The first run had 35/36 passes because the fixture used HideAndDontSave, which includes NotEditable and disabled its own bound fields. The fixture now uses DontSave; the successful receipt follows that correction. This was a test-fixture issue, not a reason to enable controls that should remain read-only. No player build was run.
+
+Images and test receipts are ignored under `.dreamy/visual-review/runtime/thunderpunch-ui-next/phase5/`. Renders use a disposable configuration, and real destination credentials are not displayed or submitted. Remaining Direct QA behavior uses its existing IMGUI setup workflow; this slice does not claim a full Reports migration or completion of every Phase 5 gate.
+
+Phase 5 slice visual review `dfdf3371-342f-4542-a8bc-42848070f24a` is finalized. Temporary configuration/window state is restored; final MCP receipt confirms BootstrapScene is clean, with Play Mode and compilation stopped.
+
+### Phase 5 Direct QA lifecycle and light skin review - 2026-12-01
+
+- [x] Cancel pending Reports work when leaving the tab, changing configuration or closing the window. Starting a new configuration/tab visit uses a fresh wizard. Discard late connection results and suppress repaint after cancellation; prevent duplicate checks while busy.
+- [x] Test accepted, authentication failure and timeout with an injected per-wizard async runner. Production retains its existing Discord/Telegram transports. No test message is sent to an external destination.
+- [x] Move Android credential embedding/build guidance into a collapsed Android build options foldout; preserve its existing gates and explicit opt-in. Correct setup guidance to point to General.
+- [x] Inspect Direct QA pending/success/error/timeout renders in dark skin, and General/Layout/Direct QA renders in light skin at 150% DPI. The UI remains a fixed 500x460 utility window with six visible tabs.
+- [x] Save a task-owned configuration asset, request an actual Editor domain reload, then verify its saved tap count and GUID. Verify the Quick Start and screenshot foldout state survives the reload. This does not prove the interactive configuration-creation dialog or a full configuration-switch test.
+- [x] Restore the original dark skin, close only the review-created window, remove the task-created asset/meta and its SessionState profile, and leave BootstrapScene clean in Edit Mode.
+- [ ] Actual 100% DPI, interactive configuration creation, and configuration switching while an async check is pending remain unverified. Do not mark the full Phase 5 acceptance matrix complete.
+
+Fresh focused EditMode receipt `phase5-direct/tests-final-result.json` passes 7/7 ThunderPunch cases: fake success/authentication/timeout, duplicate suppression, cancellation on page exit/window destruction, General binding/Undo and menu routing. The earlier 8-case query also selected one Dreamy routing test; it is not the final scoped receipt. No player build or build-staging test was requested or run for this slice.
+
+Visual states use a disposable saved configuration and a fake webhook, with auto-restore suppressed for that fixture profile. No real credential is captured in the review images. Status screenshots inject only the display state; the separate async regression proves the result/cancellation behavior. Initial visual fixtures used a null chat ID while the UI normalizes Discord chat ID to an empty string, preventing status matching; only the corrected `*-dark-final` images are used for success/error/timeout acceptance. The pending image is valid. Light theme was temporary and cleanup confirms the original skin was restored.
+
+`reload-receipt.json` confirms both foldouts true after the real reload, saved tap count4, unchanged GUID and 500x460 size. `cleanup-receipt.json` confirms task asset deletion, original skin restored, isPlaying=false and sceneDirty=false. Artifacts stay outside Assets/Git under `.dreamy/visual-review/runtime/thunderpunch-ui-next/phase5-direct/`. Existing unrelated edits remain untouched. Next build-free slice is the Phase 6 Runtime integration walkthrough; keep the remaining Editor matrix gaps explicit.
+
+Final source-bound Direct QA/light review: `bc6857d2-6bfd-4ec6-86ab-6f3d0672bb3a`.
+
+### Phase 6 Runtime integration walkthrough - 2026-12-01
+
+- [x] Add one ordered PlayMode regression: unlock -> filter/select contextual log -> Inspect object in Hierarchy -> cancel/confirm a fixture cheat -> System Info -> Performance/HUD -> cancel capture -> export PNG -> save local report -> fake failure/retry/acceptance -> relock and cancel PIN entry. Repeat for portrait and landscape.
+- [x] Use a task-owned scene object and counter. Disable persisted runtime preferences. After journal initialization, substitute a temporary DiskOutbox and use a unique screenshot subdirectory. Remove fixture report IDs, exact exported paths and empty fixture directories in teardown. No external report is sent; retry uses ReportRelayFake and a dedicated OutboxPump, not a UI retry button.
+- [x] Execute through IvanMurzak MCP 2.0.0. Final matching receipt `phase6/simulator-final-result.json`: 1/1 PlayMode test passes in 34.02 seconds. This is one integrated case, not 18 tests or a fresh full-suite result.
+- [x] Capture and inspect 18 native Simulator states: Console details, Hierarchy selection, Cheats, System Info, Performance, Compact HUD, Screenshot storage, local Bug Report and locked PIN, each in portrait and LandscapeLeft on Apple iPhone 13 Pro Max. Actual PNG dimensions are asserted at 1284x2778 and 2778x1284. Screenshot storage is intentionally scrolled to its bottom in these captures.
+- [x] Restore the original Simulator portrait position/size/scale, clear the evidence environment switch and finish in clean BootstrapScene Edit Mode. `phase6/cleanup-receipt.json` confirms isPlaying=false, isCompiling=false, sceneDirty=false and no fixture DebuggerRuntime remains. The capture helper has exited.
+- [ ] Complete the wider matrix: smallest phone, opposite landscape notch, keyboard/focus and physical touch, rotation with open dropdowns/modals, desktop navigation, repeated Editor-window callbacks and measured performance. Compact HUD readability/touch at physical device scale remains part of that gate. This slice does not close the whole Phase 6 or remaining Phase 5 gates.
+
+Observed fixture failures were corrected before the final receipt: a child of the debugger is intentionally excluded from scene inspection; selecting a log immediately after changing its filter races the deferred list refresh; multiple Game Views let native capture use the ordinary Game View resolution. The final evidence path closes the test-created ordinary Game View before enabling Simulator and asserts PNG dimensions. Earlier functional and Simulator passes predate these final isolation/dimension checks and are historical receipts only. Runtime product behavior was not changed for these fixture issues.
+
+Source-bound visual review: `249a6ec9-c5ca-476e-8af4-6f247ddcff07`. Artifacts remain ignored outside Assets under `.dreamy/visual-review/runtime/thunderpunch-ui-next/phase6/`. The plain backdrop and QA object/counter belong to the fixture; these images establish runtime UI behavior in Simulator, not gameplay or physical-device performance. Existing unrelated edits were preserved. No player build was run.
+
+### Phase 6 small phone and reverse-notch rotation - 2026-12-02
+
+- [x] Fix shared uGUI dropdown lifecycle on resize. StyleDropdown now installs DropdownResizeGuard for HUD mode, Cheats category and Screenshot preset. Dismiss the existing popup and input blocker after layout completes; retain its value and allow reopening/selection. Runtime code has no Editor dependency, per-frame polling or prefab/reference rewrite.
+- [x] Reproduce the old popup remaining open across a 320x568 -> 568x320 geometry-fixture resize. Defer dismissal by one frame: calling Hide inside the layout callback caused the observed GraphicRegistry/rebuild-loop error and is not the accepted implementation. Fresh `phase6-responsive/shared-tests-result.json` passes 2/2: Performance HUD reflow plus both other shared dropdown consumers, checking blocker removal, reopening and selection.
+- [x] Run the full integration fixture on Apple iPhone SE (2nd generation), portrait and LandscapeRight. `se/tests-result.json` passes 1/1, including PNG dimensions 750x1334 and 1334x750. This is the installed small Simulator model; the 320x568 check above is a separate geometry fixture with its own scaler overrides.
+- [x] Run the same fixture on Apple iPhone 13 Pro Max with reverse-notch LandscapeRight (90 degrees), plus portrait. `notch-right/tests-result.json` passes 1/1 and asserts PNG dimensions 1284x2778 and 2778x1284. The previous slice exercised LandscapeLeft; this slice covers the other notch direction.
+- [x] In both profiles, rotate while the confirmation is open and assert Confirm/Cancel remain inside the live safe area, then cancel without invoking the action. Open the HUD menu, rotate, assert its old popup closes, restore orientation and continue the HUD/capture/report/relock workflow. No report is sent externally.
+- [x] Capture 22 native Simulator states per profile (44 total). Inspect the menu, rotated modal and representative tab renders. Per-state `*-viewport.txt` records physical resolution, orientation, safe area and live root Canvas scale/rectangle. The notched landscape safe area is x=141, y=63, width=2496, height=1221 at 2778x1284; the SE profile has no inset. Visual screenshots are separate evidence from geometry fixtures and test counts.
+- [x] Preserve the existing DPI/scaler policy, serialized assets and unrelated edits. Restore original iPhone 13 Pro Max portrait window/scale and clear all three test environment switches. `cleanup-receipt.json` confirms Edit Mode, compilation stopped and sceneDirty=false. Both capture helpers exited. No player build was run.
+- [ ] Keyboard/focus, desktop navigation, complete 320x568 tab/scroll matrix, physical touch/HUD readability, remaining Editor 100% DPI cases and measured performance remain open. The simulator tests invoke UI callbacks and do not establish physical touchscreen/keyboard behavior. Phase 6 is not complete as a whole.
+
+Artifacts: `.dreamy/visual-review/runtime/thunderpunch-ui-next/phase6-responsive/` (ignored, outside Assets). Source-bound selected visual review: `21f63f45-6ba2-40a8-a2e8-8ecc98532f12`. Counts above describe separate focused receipts; they are not a fresh full-suite total. The initial test draft used TMP's IsExpanded API on legacy uGUI Dropdown and was corrected before the runtime regression; the successful receipts use the installed uGUI contract.
+
+### Asset Store source replacement decision - 2026-12-02
+
+The owner requested replacing inherited SRDebugger/Foundation/Presentation source
+and assets with independent ThunderPunch implementations. Continue in the same
+repository/main branch. The earlier UI redesign is a behavior/visual baseline,
+not proof of independent source. Track module replacement and acceptance in
+[Independent implementation](../../LocalPackages/com.thunderpunch.debugger-rebrand/Documentation~/INDEPENDENT_IMPLEMENTATION.md).
+
+- [x] Record a conservative hashed replacement inventory and add a failing-closed
+  inherited-tree path gate (two Python fixture tests pass).
+- [x] Write direct-Unity DPI scaling and verify seven policy cases plus a UI consumer.
+- [x] Write compatibility implementations for BaseBehaviour and ComponentBehaviour;
+  direct binding probe verifies search/create/repeated binding and getters.
+- [ ] Complete fresh Foundation regression acceptance, then replace services,
+  reflection/layout controls, all Presentation behavior and original UI assets.
+- [ ] Remove inherited content/dependencies after migration, review provenance,
+  run clean-consumer/device/performance acceptance and prepare Store submission.
+
+No player build, public upload or claim of complete replacement accompanies
+these first component replacements. Existing GUIDs/serialized contracts remain
+in their compatibility locations during the transition.
+
+### Independent runtime services and Console acceptance - 2026-12-02
+
+- [x] Replace registry/service lifecycle and property/method binding compatibility
+  implementations. Focused new tests pass 3/3 for services and 3/3 for bindings;
+  prior combined consumer receipts pass 16/16 and 9/9, scoped to their inputs.
+- [x] Replace Console ingestion/history/collapse/context handling. New threaded
+  burst regression passes: bounded queue, severity counters, Clear/history,
+  duplicate identity and main-thread drain order.
+- [x] Correct shared safe-area conversion for separate RenderTexture targets;
+  use it for drawer spacers, drawer offset and PIN layout. Preserve script GUIDs
+  and prefab bindings. The speculative earlier drawer-baseline change was reverted.
+- [x] Expanded workspace/foundation run passes 50/51 and exposes PIN centering
+  offscreen; targeted post-fix PIN/passphrase/keypad/selector/Console run passes
+  8/8. The 51-test receipt remains failed overall; counts are not merged.
+- [x] Post-fix full notched Simulator workflow passes 1/1, with 22 native portrait
+  and LandscapeRight states under `phase6-responsive/independent-pin`. Inspect
+  PIN safe-area placement. Restore the original Simulator and clear test switches;
+  no player build, external report or public upload was performed.
+- [x] Add missing Tabler/MiniJSON/CircularBuffer notice inventory. Conservative
+  SRF provenance comparator has six passing fixtures and reports 2 declared-map
+  matches, 1 import-layout candidate, 53 files still requiring manual review.
+- [ ] Complete Console row/filter and remaining Presentation implementation and
+  asset ownership, exact dependency/license review, clean-consumer tests and the
+  remaining device/performance/release checks before a Store candidate exists.
+
+Detailed module checklist and source hashes remain in the package's independent
+implementation documents. Namespace changes and passing UI tests do not close
+the provenance or submission gates.
+
+- [x] Fresh current-source clean consumer: 102/102 EditMode and 8/8 selected
+  PlayMode tests pass on Unity 6000.4.12f1. Direct dependencies are only
+  ThunderPunch and Unity Test Framework. Static consumer profile passes;
+  zero C# compiler errors. This proves the tested standalone integration,
+  not public distribution rights or full device/rendering acceptance.
+
+### Runtime presenter replacement acceptance - 2026-12-02
+
+- [x] Replace Console filter state, list/row/tab presenters, fixed-height pooled
+  layout, service facade, System Info model/provider/presenter and Options
+  service/container/definition implementations while preserving current bindings.
+- [x] Add regression coverage for a 1,000-row pool, recycled child-text hits,
+  nested option batches/removal/disposal, reflection scanning without invocation,
+  report privacy/snapshotting and additive cloud build metadata.
+- [x] Fix World Space receiving Simulator notch insets and dropdown opening
+  being mistaken for a resize. Original reproductions pass 2/2; the current
+  complete package PlayMode suite passes 135/135.
+- [x] Current-source independent consumer passes 186/186 EditMode tests with
+  graphics enabled and a short task TEMP path. Preserve the first headless
+  166/186 failed receipt rather than classifying it as a product pass.
+- [x] Fresh full notched Simulator workflow passes 1/1 with 22 native captures.
+  Inspect portrait/landscape Console and System Info, restore Editor state and
+  clear fixture switches. Review: `fb13fb56-34a7-49be-a0a0-633d9afba7c0`.
+- [ ] Finish fresh full consumer PlayMode acceptance and remaining source/asset,
+  device/performance, validator and submission gates. No player build or public
+  upload accompanies this slice.
+
+### Performance implementation and current runtime acceptance - 2026-12-02
+
+- [x] Replace profiler deque, graph mesh, axis labels, Memory/Mono/FPS and enable
+  controls with compatibility implementations. Preserve prefab GUIDs and public
+  binding fields. Deque and clipped mesh regressions plus reflow/restart pass 4/4.
+- [x] Correct the graph draft's label activation inside mesh rebuild; perform
+  activation during the normal frame phase. Keep the initial 2/4 failed receipt.
+- [x] Verify the graph on iPhone 13 Pro Max and iPhone SE portrait/LandscapeRight:
+  integration 1/1 per profile, 44 native captures and inspected Performance views.
+  Source-bound review: `732d5321-2273-4fa6-ae3d-d041ff47d1e2`.
+- [x] After the remaining profiler control replacements, run a fresh complete
+  sandbox suite: 137/137 PlayMode. Current independent consumer: 186/186 EditMode
+  and 137/137 PlayMode. These are separate matching receipts, not accumulated totals.
+- [x] Traverse 220 serialized catalog/prefab dependencies: no duplicate GUIDs;
+  24 external GUIDs resolve to Unity uGUI. Dynamic loads and fileIDs remain a
+  separate verification scope. Eight Python fixtures pass.
+- [ ] Complete remaining Foundation/Presentation ownership and original asset
+  migration, final artifact and release gates. No player build or public upload.
+
+
+Current runtime slice final receipts: sandbox PlayMode **137/137**; independent
+consumer EditMode **186/186**, PlayMode **137/137**. The final native workflow
+passes **1/1** with 22 captures after all profiler control changes; review
+`95a90399-44a5-48e3-8b88-9c980359f7f9`. Editor state is restored and no task capture
+helper or consumer Editor remains running. The concrete next asset queue has
+52 reachable imported non-script assets requiring review/replacement. The full
+source/asset migration and Store submission remain open.
+
+
+### Feedback and utility asset migration - 2026-12-03
+
+- [x] Replace five inherited animation dependencies with six newly authored
+  feedback assets, retaining PIN/error contracts and paused-game behavior.
+- [x] Replace seventeen inherited PNG/PSD dependencies with fourteen maintained
+  geometric sprites, preserving prefab references and sliced surface sizing.
+- [x] Current independent consumer: 190/190 EditMode +139/139 PlayMode pass.
+  Receipts: thunderpunch-independent/utility-surfaces/consumer. Earlier 138/139
+  sandbox result remains failed; fix its new order-dependent fixture explicitly.
+- [x] Refresh catalog/prefab closure: 218 assets, no duplicate GUIDs. Queue now
+  separates 22 replaced-but-not-excluded originals from 30 pending assets.
+- [x] Native Simulator acceptance for the new feedback/sprite inputs: iPhone
+  13 Pro Max and iPhone SE, each1/1 workflow +22 portrait/landscape captures;
+  review a5874814-e736-4730-883a-bce7e659abce. Restore Editor/Simulator state.
+- [ ] Complete remaining source/prefab/style ownership, exclude replaced and
+  unused inherited files, and satisfy final artifact/device/release checks.
+
+Detailed current evidence and exclusions are in the package's
+INDEPENDENT_IMPLEMENTATION.md and ASSET_REPLACEMENT_QUEUE.json. No player build
+or public upload accompanies this migration.
+
+
+Post-capture-fixture acceptance remains full consumer PlayMode139/139
+(utility-surfaces/consumer-final/playmode.xml); only the PlayMode handshake
+fixture changed from the prior190/190 Editor acceptance. Eight Python audit
+fixtures pass. Keep the failed native sharing-violation receipt for traceability.
+The full source/asset migration and Store submission remain incomplete; no build,
+commit/push, public export or upload was performed in this asset slice.
+
+
+- [x] Exclude22 replaced original assets plus an unused PIN controller through
+  Unity AssetDatabase after static/native zero-consumer checks; preserve an
+  ignored recovery archive. All218 serialized runtime dependency hashes remain
+  unchanged, focused Editor tests4/4 pass. Remaining reachable asset queue:30.
+
+
+Final state after23 original asset removals: independent consumer190/190
+EditMode +139/139 PlayMode pass (utility-surfaces/exclusion), matching1,046
+imported input hashes. Both Simulator profiles remain valid against unchanged
+presentation inputs. The remaining source/asset migration is still active.
+
+
+### Handoff 2026-12-03 ? asset/icon refresh ?ang d?
+
+- [x] T?i19 SVG Tabler3.34.1 MIT, pin SHA v? license; ch?a d?ng Icons8 m?i.
+- [ ] Rasterize/import/bind icon Actions v? b? sung credit nh? cu?i navigation.
+- [ ] Test responsive c?c thay ??i n?y; ch?a d?ng receipts tr??c ?? nghi?m thu ch?ng.
+- [x] L?u handoff v? portable test evidence trong package Documentation~; log/screenshot/cache local kh?ng push.
+
+Xem `LocalPackages/com.thunderpunch.debugger-rebrand/Documentation~/HANDOFF_2026-12-03.md` ?? ti?p t?c tr?n m?y c?ng ty.

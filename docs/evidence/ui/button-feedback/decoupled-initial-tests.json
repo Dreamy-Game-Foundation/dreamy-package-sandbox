@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "command": "run-tool",
+  "data": {
+    "tool": "tests-run",
+    "result": {
+      "status": "success",
+      "structured": {
+        "result": {
+          "Summary": {
+            "Status": "Failed",
+            "TotalTests": 62,
+            "PassedTests": 61,
+            "FailedTests": 1,
+            "SkippedTests": 0,
+            "Duration": "00:00:06.2985160"
+          },
+          "Results": [
+            {
+              "Name": "Dreamy.UI.Tests.Editor.UIButtonFeedbackPlayModeChecks.RealLifecycle_PausePressClickDisableAndReopen",
+              "Status": "Failed",
+              "Duration": "00:00:03.6060000",
+              "Message": "  Expected: (1.40, 0.80, 1.00)\n  But was:  (1.51, 0.70, 1.00)\n"
+            }
+          ]
+        }
+      }
+    },
+    "editor": {}
+  },
+  "errors": [],
+  "warnings": []
+}

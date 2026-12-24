@@ -1,0 +1,48 @@
+{
+  "taskId": "button-feedback-mobile",
+  "timestamp": "2026-12-24T08:31:33.201598+00:00",
+  "status": "degraded",
+  "changes": [
+    "Treat active pointer drag as cancellation before eligibleForClick is cleared by Unity input modules",
+    "Project default changed to SoftPress; existing assigned presets preserved",
+    "Library ReduceMotion startup preference and UIButtonFeedback.ReduceMotion runtime setting, reset across sessions; stops active feedback on next Update without changing Button clicks/colors",
+    "Document motion selection and integration limits"
+  ],
+  "unity": "6000.4.12f1",
+  "verification": {
+    "editorTarget": "dreamy-package-sandbox; verified Application.dataPath via IvanMurzak CLI",
+    "editMode": {
+      "status": "pass",
+      "passed": 30,
+      "failed": 0,
+      "receipt": "editmode.json"
+    },
+    "enterExitPlayMode": {
+      "status": "fail",
+      "passed": 30,
+      "failed": 1,
+      "receipt": "playmode-lifecycle.json",
+      "reason": "Uncleaned _ServiceManager reported during scene close; repeats after empty-scene isolation. Not suppressed or fixed in this task."
+    },
+    "hardwareTouchAndDevicePerformance": "not-run"
+  },
+  "observations": [
+    "Batch attempt refused due to an existing Editor; switched to the verified project CLI connection",
+    "Initial EditMode drag fixture required explicit module OnEnable; corrected fixture and passed real PointerInputModule transfer regression",
+    "MainScene was clean before isolation and restored afterwards",
+    "Lessons record failed with localeCompare error; local failure inputs retained"
+  ],
+  "limitations": [
+    "Does not automatically detect OS accessibility preferences or persist user choices; game settings owner supplies those",
+    "No device validation",
+    "PlayMode lifecycle gate remains degraded due to _ServiceManager cleanup error"
+  ],
+  "sourceSHA256": {
+    "LocalPackages/com.dreamy.ui/Runtime/Button/UIButtonFeedback.cs": "1261cbc942a7e1e05b59ea78e8fcf2546f44a3c0277303473ada70564940ea00",
+    "LocalPackages/com.dreamy.ui/Runtime/Button/UIButtonFeedbackDefaults.cs": "ca11fe066cb92469f6c4502a03718d0d23e8bd686b54ebb2ea82d0dea93b6d52",
+    "LocalPackages/com.dreamy.ui/Editor/UIButtonFeedbackDefaultsEditor.cs": "f8e8b7e45c99418a690fd6b962ebf8e4234a25612c8f5d59e1af3a18e5a60bc1",
+    "LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackTests.cs": "8a5948ef5ee4dbebc581e9f5d7af68b3bcce0f5557b13b361f282cac95f688b5",
+    "LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackPlayModeChecks.cs": "dfd62997262ec4fb261e88349fc89e3f7f15bd8a75171295cd7896a46f333f5a",
+    "Assets/Resources/Dreamy/UI/ButtonFeedbackDefaults.asset": "7db196cb8f0c4995da19eb1a613404fe0bca1567eb959c3fe32ac9050ec658e4"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "command": "run-tool",
+  "data": {
+    "tool": "tests-run",
+    "result": {
+      "status": "success",
+      "structured": {
+        "result": {
+          "Summary": {
+            "Status": "Failed",
+            "TotalTests": 31,
+            "PassedTests": 30,
+            "FailedTests": 1,
+            "SkippedTests": 0,
+            "Duration": "00:00:05.0220880"
+          },
+          "Results": [
+            {
+              "Name": "Dreamy.UI.Tests.Editor.UIButtonFeedbackPlayModeChecks.RealLifecycle_PausePressReleaseDisableAndReopen",
+              "Status": "Failed",
+              "Duration": "00:00:03.3330000",
+              "Message": "Unhandled log message: '[Error] Some objects were not cleaned up when closing the scene. (Did you spawn new GameObjects from OnDestroy?)\nThe following scene GameObjects were found:\n_ServiceManager\n'. Use UnityEngine.TestTools.LogAssert.Expect",
+              "StackTrace": "\n"
+            }
+          ]
+        }
+      }
+    },
+    "editor": {}
+  },
+  "errors": [],
+  "warnings": []
+}

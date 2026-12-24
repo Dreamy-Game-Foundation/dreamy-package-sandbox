@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "foundation-button-styles",
+  "status": "complete",
+  "objective": "Add Punch/Tilt/Lift with individually tuned assets and integrate diverse feedback into Foundation panel buttons",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/foundation-button-styles/verification.json"
+}

@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "command": "exec",
+  "data": {
+    "output": "9 results\n{state:rest,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-rest.png,overlaps:[]}\n{state:hold,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-hold.png,overlaps:[]}\n{state:release,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-release.png,overlaps:[]}\n{state:rest,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-rest.png,overlaps:[]}\n{state:hold,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-hold.png,overlaps:[]}\n{state:release,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-release.png,overlaps:[]}\n{state:rest,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-rest.png,overlaps:[]}\n{state:hold,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-hold.png,overlaps:[]}\n{state:release,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-release.png,overlaps:[]}",
+    "result": {
+      "status": "success",
+      "content": [
+        {
+          "type": "text",
+          "text": "9 results\n{state:rest,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-rest.png,overlaps:[]}\n{state:hold,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-hold.png,overlaps:[]}\n{state:release,width:720,height:1280,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-720x1280-release.png,overlaps:[]}\n{state:rest,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-rest.png,overlaps:[]}\n{state:hold,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-hold.png,overlaps:[]}\n{state:release,width:1080,height:1920,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1080x1920-release.png,overlaps:[]}\n{state:rest,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-rest.png,overlaps:[]}\n{state:hold,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-hold.png,overlaps:[]}\n{state:release,width:1200,height:900,output:.dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548/foundation-1200x900-release.png,overlaps:[]}",
+          "data": null,
+          "mimeType": "text/plain",
+          "resource": null
+        }
+      ]
+    },
+    "editor": {
+      "source": "running"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

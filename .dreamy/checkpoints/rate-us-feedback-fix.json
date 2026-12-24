@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "rate-us-feedback-fix",
+  "status": "complete",
+  "objective": "Repair RateUs missing address and Feedback null sample component assumption",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/rate-us-feedback-fix/verification.json"
+}

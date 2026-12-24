@@ -1,0 +1,23 @@
+{
+  "name": "Foundation.PanelRegression.Editor.Tests",
+  "references": [
+    "Dreamy.Template.Runtime",
+    "Dreamy.UI.Runtime",
+    "Dreamy.Feedback.Runtime",
+    "Dreamy.Feedback.Contracts",
+    "UnityEngine.UI",
+    "Unity.Addressables.Editor",
+    "Unity.Addressables",
+    "Unity.ResourceManager"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

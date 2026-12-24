@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-button-feedback-default-ux",
+  "status": "complete",
+  "objective": "Compact preset-first UX, project default for new components only, optional local customization",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/button-feedback/default-ux/verification.json"
+}

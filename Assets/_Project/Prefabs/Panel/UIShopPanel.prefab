@@ -145,8 +145,12 @@ MonoBehaviour:
   durationIn: 0.25
   durationOut: 0.2
   overrideDurationOut: 0
+  overrideDelayIn: 0
   delayIn: 0
+  overrideDelayOut: 0
   delayOut: 0
+  overrideIgnoreTimeScale: 0
+  ignoreTimeScale: 0
   rectTransform: {fileID: 4821828756694161449}
   offset: {x: -300, y: 0}
 --- !u!225 &1584515195809052907
@@ -183,8 +187,12 @@ MonoBehaviour:
   durationIn: 0.25
   durationOut: 0.2
   overrideDurationOut: 0
+  overrideDelayIn: 0
   delayIn: 0
+  overrideDelayOut: 0
   delayOut: 0
+  overrideIgnoreTimeScale: 0
+  ignoreTimeScale: 0
   canvasGroup: {fileID: 1584515195809052907}
 --- !u!1 &1800697970227504233
 GameObject:
@@ -403,7 +411,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 585, y: -50}
+  m_AnchoredPosition: {x: 642, y: -50}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &8654468019386639001
@@ -646,7 +654,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 585, y: 0}
+  m_AnchoredPosition: {x: 642, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &5509371795431597025
@@ -773,8 +781,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Dreamy.UI.Runtime::Dreamy.UI.TweenDelayControl
   showInterval: 0.05
   hideInterval: 0.03
+  startDelay: 0
   reverseHideOrder: 1
-  includeInactive: 1
 --- !u!114 &5331314267026739687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -797,8 +805,12 @@ MonoBehaviour:
   durationIn: 0.25
   durationOut: 0.2
   overrideDurationOut: 0
+  overrideDelayIn: 0
   delayIn: 0
+  overrideDelayOut: 0
   delayOut: 0
+  overrideIgnoreTimeScale: 0
+  ignoreTimeScale: 0
   canvasGroup: {fileID: 1015294376684719509}
 --- !u!114 &2537247620471698166
 MonoBehaviour:
@@ -813,11 +825,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Dreamy.UI.Runtime::Dreamy.UI.UITweenPlayer
   collectionMode: 0
-  stagger:
-    enabled: 1
-    showInterval: 0.02
-    hideInterval: 0.01
-    reverseHideOrder: 1
   manualTargets: []
   references:
     version: 2

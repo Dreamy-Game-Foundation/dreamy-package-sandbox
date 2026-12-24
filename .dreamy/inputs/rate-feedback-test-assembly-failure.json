@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "rate-feedback-test-assembly-references",
+  "taskId": "rate-us-feedback-fix",
+  "operation": "test-editmode",
+  "outcome": "fail",
+  "signature": "Test assembly optional TestAssemblies plus explicit UnityEngine.TestRunner/UnityEditor.TestRunner produced duplicate references; removed explicit references; successful final run 2/2",
+  "observedAt": "2026-12-24T08:03:00Z"
+}

@@ -1,0 +1,36 @@
+{
+  "taskId": "rate-us-feedback-fix",
+  "status": "pass",
+  "unityVersion": "6000.4.12f1",
+  "causes": {
+    "RateUs": "Address.RateUsPanel pointed to Panel/RateUsPanel.prefab with no address entry; actual prefab is imported Settings sample outside the Panel folder entry.",
+    "Feedback": "FoundationFeatureDemos assumed FeedbackSampleDefinitions on GameFeedbackRig, which intentionally has no such demo component."
+  },
+  "changes": [
+    "Add explicit Rate Us address entry referencing existing sample prefab GUID",
+    "Bind ButtonClick FeedbackDefinition directly on FoundationDemo prefab",
+    "Remove sample-component lookup from Feedback action; check service readiness and missing definition with diagnostic",
+    "Add reusable scoped Editor repair command and regression fixture"
+  ],
+  "tests": {
+    "result": "Passed",
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "fixture": "Dreamy.Template.Tests.FoundationPanelRegressionTests",
+    "includes": [
+      "Unique Rate Us key maps to correct prefab; star/rate/close bindings nonnull",
+      "EnterPlayMode: Addressables load succeeds, instantiate RateUs, select stars and deactivate/reactivate",
+      "Production GameFeedbackRig has no FeedbackSampleDefinitions; real Foundation Feedback button invoked twice without null"
+    ]
+  },
+  "testInfrastructureObservations": [
+    "First run selected zero tests due to test assembly mode; moved fixture to a dedicated Editor-only test assembly",
+    "Next compile rejected duplicate TestRunner references added implicitly by TestAssemblies; removed explicit duplicates and reran successfully"
+  ],
+  "limits": [
+    "Connected MCP targets army-tactics; batchmode executed against sandbox after confirming no sandbox Editor was open",
+    "No player build/catalog bundle rebuild or external store URL tested",
+    "Unrelated existing working tree changes retained"
+  ]
+}

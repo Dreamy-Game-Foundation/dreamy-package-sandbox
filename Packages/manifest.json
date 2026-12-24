@@ -19,6 +19,7 @@
     "com.dreamy.editor-tools"
   ],
   "dependencies": {
+    "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
     "com.cysharp.unitask": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
     "com.demigiant.dotween": "https://github.com/grashaar/DOTween.git",
     "com.dreamy.assets": "file:../LocalPackages/com.dreamy.assets",
@@ -42,7 +43,7 @@
     "com.dreamy.feedback": "file:../LocalPackages/com.dreamy.feedback",
     "com.dreamy.localization": "file:../LocalPackages/com.dreamy.localization",
     "com.dreamy.ui": "file:../LocalPackages/com.dreamy.ui",
-    "com.ivanmurzak.unity.mcp": "1.17.0",
+    "com.ivanmurzak.unity.mcp": "2.2.0",
     "com.thunderpunch.debugger": "file:../LocalPackages/com.thunderpunch.debugger-rebrand",
     "com.unity.addressables": "2.9.1",
     "com.unity.ai.navigation": "2.0.13",

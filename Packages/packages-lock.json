@@ -1,5 +1,22 @@
 {
   "dependencies": {
+    "com.coplaydev.unity-mcp": {
+      "version": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.physics2d": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.screencapture": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.nuget.newtonsoft-json": "3.0.2",
+        "com.unity.test-framework": "1.1.31"
+      },
+      "hash": "81542a7e86292b5c4c21b1782c5af23b567f45ce"
+    },
     "com.cysharp.unitask": {
       "version": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
       "depth": 0,
@@ -56,7 +73,8 @@
       "depth": 0,
       "source": "local",
       "dependencies": {
-        "com.unity.nuget.newtonsoft-json": "3.2.1"
+        "com.unity.nuget.newtonsoft-json": "3.2.1",
+        "com.cysharp.unitask": "2.5.10"
       }
     },
     "com.dreamy.datasave": {
@@ -198,7 +216,8 @@
         "com.dreamy.audio": "0.1.0",
         "com.cysharp.unitask": "2.5.10",
         "com.dreamy.feature": "0.1.0",
-        "com.dreamy.ui": "0.2.0"
+        "com.dreamy.ui": "0.2.0",
+        "com.dreamy.feature.economy": "0.8.1"
       }
     },
     "com.dreamy.feature.shop": {
@@ -212,7 +231,8 @@
         "com.dreamy.feature": "0.2.0",
         "com.dreamy.ui": "1.0.5",
         "com.cysharp.unitask": "2.5.10",
-        "com.unity.nuget.newtonsoft-json": "3.2.1"
+        "com.unity.nuget.newtonsoft-json": "3.2.1",
+        "com.dreamy.feedback": "0.4.1"
       }
     },
     "com.dreamy.feature.tutorial": {
@@ -263,11 +283,12 @@
         "com.cysharp.unitask": "2.5.10",
         "com.demigiant.dotween": "0.0.3",
         "com.dreamy.core": "1.1.2",
-        "com.dreamy.assets": "1.0.1"
+        "com.dreamy.assets": "1.0.1",
+        "com.unity.inputsystem": "1.19.0"
       }
     },
     "com.ivanmurzak.unity.mcp": {
-      "version": "1.17.0",
+      "version": "2.2.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {

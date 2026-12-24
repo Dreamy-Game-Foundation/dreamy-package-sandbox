@@ -1,0 +1,70 @@
+{
+  "taskId": "foundation-button-styles",
+  "status": "pass",
+  "unity": "6000.4.12f1",
+  "tests": {
+    "total": 70,
+    "passed": 70,
+    "failed": 0,
+    "existingTweenCases": 44,
+    "buttonEditModeCases": 25,
+    "realPlayModeLifecycleCases": 1,
+    "receipt": "tests.json"
+  },
+  "prefab": "Assets/_Project/Prefabs/Panel/FoundationDemoPanel.prefab",
+  "mapping": {
+    "AddScoreButton": "Pop",
+    "DamageButton": "Punch",
+    "HealButton": "Jelly",
+    "SaveButton": "DepthPress",
+    "LoadButton": "SquashStretch",
+    "ShopButton": "Lift",
+    "DailyRewardButton": "Pop",
+    "SoundButton": "Punch",
+    "SettingsButton": "SoftPress",
+    "RateUsButton": "Tilt",
+    "MissionsButton": "Lift",
+    "ProgressionButton": "SquashStretch",
+    "LuckyWheelButton": "Jelly",
+    "TutorialButton": "SoftPress",
+    "EconomyButton": "DepthPress",
+    "FeedbackButton": "Tilt",
+    "OnlineRewardButton": "Pop",
+    "ToggleButton": "SoftPress",
+    "CloseButton": "SoftPress"
+  },
+  "invariants": [
+    "Preserved 19 Foundation panel binding fileIDs against task-start snapshot",
+    "Root Button/click bindings and root rect dimensions preserved",
+    "Feedback targets a dedicated Visual child; old UIScalable disabled",
+    "Panel entry tweens retain their parent transforms",
+    "No button callbacks or business-logic changes"
+  ],
+  "visualVerification": {
+    "method": "Actual saved prefab instantiated in temporary additive scene; Camera.Render with actual feedback sequence sampled at hold 0.12s and release 30% duration",
+    "resolutions": [
+      "720x1280",
+      "1080x1920",
+      "1200x900"
+    ],
+    "states": [
+      "rest",
+      "hold",
+      "release"
+    ],
+    "overlappingVisualAabbs": "None >1 pixel at nine sampled states",
+    "filesRoot": ".dreamy/visual-review/runs/66caf06a-c67a-4029-8d4b-1c612a5eb548"
+  },
+  "observations": [
+    "Initial preview-scene render was blank; corrected capture to a normal temporary additive scene, then inspected real rendered images",
+    "Feedback assignment was absent on a subsequent reload after initial tests; final wiring was reapplied to current prefab contents and verified by reload. The source of the intervening rewrite was not established.",
+    "Initial large Tilt angle on wide buttons and simultaneous expansion caused tight/overlapping visuals; reduced Tilt to 2 degrees and inset visual children horizontally 4.5% per side, vertically 4 UI units"
+  ],
+  "limitations": [
+    "Sampled screenshots establish appearance at recorded states, not continuous video or human preference",
+    "Landscape uses existing scroll view; lower rows require scrolling",
+    "No hardware touch or device validation",
+    "Rendered fixture does not claim successful shop/reward transactions",
+    "Unrelated existing working tree changes preserved"
+  ]
+}

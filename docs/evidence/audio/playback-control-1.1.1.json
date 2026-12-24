@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.1",
+  "commit": "be702b6f2edf7944489b494e0cf0ed4af0148e70",
+  "tag": "v1.1.1",
+  "published": true,
+  "verification": {
+    "EditMode": {
+      "Summary": {
+        "Status": "Passed",
+        "TotalTests": 18,
+        "PassedTests": 18,
+        "FailedTests": 0,
+        "SkippedTests": 0,
+        "Duration": "00:00:06.1345580"
+      },
+      "Results": [
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.GenerateLibrary_EmitsStringIds",
+          "Status": "Passed",
+          "Duration": "00:00:00.0070000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.ToIdentifier_ConvertsGroupedKeyToPascalName",
+          "Status": "Passed",
+          "Duration": "00:00:00.0020000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.TryValidateLibrary_RejectsDuplicateRuntimeId",
+          "Status": "Passed",
+          "Duration": "00:00:00.0010000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyTests.AddMissingCasualDefaultBuses_DoesNotReplaceExistingBus",
+          "Status": "Passed",
+          "Duration": "00:00:00.0020000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_BackingFields_AreWritableForUnitySerialization",
+          "Status": "Passed",
+          "Duration": "00:00:00.0010000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_WithLibraryAndKey_IsValid",
+          "Status": "Passed",
+          "Duration": "00:00:00.0010000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_WithWhitespace_IsInvalid",
+          "Status": "Passed",
+          "Duration": "00:00:00"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioKeyTests.NewProfile_HasCasualDefaultBuses",
+          "Status": "Passed",
+          "Duration": "00:00:00.0010000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(CompressedInMemory)",
+          "Status": "Passed",
+          "Duration": "00:00:00.5830000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(Streaming)",
+          "Status": "Passed",
+          "Duration": "00:00:00.5620000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(DecompressOnLoad)",
+          "Status": "Passed",
+          "Duration": "00:00:00.4700000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_ProceduralClipHasSafeFallback",
+          "Status": "Passed",
+          "Duration": "00:00:00.0930000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(CompressedInMemory,1)",
+          "Status": "Passed",
+          "Duration": "00:00:00.6730000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(CompressedInMemory,2)",
+          "Status": "Passed",
+          "Duration": "00:00:00.6860000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(Streaming,1)",
+          "Status": "Passed",
+          "Duration": "00:00:00.6600000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(Streaming,2)",
+          "Status": "Passed",
+          "Duration": "00:00:00.9470000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(DecompressOnLoad,1)",
+          "Status": "Passed",
+          "Duration": "00:00:00.6280000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(DecompressOnLoad,2)",
+          "Status": "Passed",
+          "Duration": "00:00:00.6440000"
+        }
+      ]
+    },
+    "PlayMode": {
+      "Summary": {
+        "Status": "Passed",
+        "TotalTests": 19,
+        "PassedTests": 19,
+        "FailedTests": 0,
+        "SkippedTests": 0,
+        "Duration": "00:00:00.8567370"
+      },
+      "Results": [
+        {
+          "Name": "Dreamy.Audio.Tests.AudioButtonTriggerTests.PointerDownShortLongSubmitDisabledAndCooldownFollowNativeBoundaries",
+          "Status": "Passed",
+          "Duration": "00:00:00.4230000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AdmissionDefaultsToOffAndReconfigurationDoesNotStopExistingVoices",
+          "Status": "Passed",
+          "Duration": "00:00:00.0150000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AdmissionReservesFourOfTwentyFourSfxSlotsWithoutStealingOrLimitingMusic",
+          "Status": "Passed",
+          "Duration": "00:00:00.0220000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AttachedAndPositionedPlaybackUseTheSameRequestPolicies",
+          "Status": "Passed",
+          "Duration": "00:00:00.0220000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.DefaultOptionsPreserveFadeInWhileManualInitialGainCanSkipIt",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.InvalidPoliciesAndGainFailBeforePlayback",
+          "Status": "Passed",
+          "Duration": "00:00:00.0030000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.KeyAndDirectRequestsShareAdmissionCooldownAndSequentialVariants",
+          "Status": "Passed",
+          "Duration": "00:00:00.0130000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.MutedAndInstanceRejectedRequestsPreserveTheNextVariant",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.NullSelectedVariantReturnsItsRentedSourceAndPreservesVariantState",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.OptionalControlReportsUnavailableServiceKeyAndFileWithoutThrowing",
+          "Status": "Passed",
+          "Duration": "00:00:00.0010000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.PausedVoiceRetainsHandleAndGainAutomationUntilResume",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RejectedPoolOrBusRequestDoesNotAdvanceVariantOrConsumeCooldown(True)",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RejectedPoolOrBusRequestDoesNotAdvanceVariantOrConsumeCooldown(False)",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RequestOverridesDoNotMutateAssetAndLegacyRequestStillUsesAuthoredSettings",
+          "Status": "Passed",
+          "Duration": "00:00:00.0220000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RequestRandomPitchOverridesBothDisabledAndEnabledContexts",
+          "Status": "Passed",
+          "Duration": "00:00:00.0220000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.ReversibleGainKeepsTheSameVoiceAndCombinesWithMuteBusAndStopFade",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.DreamyAudio_Service_IsAvailable",
+          "Status": "Passed",
+          "Duration": "00:00:00"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.SetVolume_UpdatesPlayingSourcesWithoutMixer_AndRestoresVolume(\"music\")",
+          "Status": "Passed",
+          "Duration": "00:00:00.0220000"
+        },
+        {
+          "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.SetVolume_UpdatesPlayingSourcesWithoutMixer_AndRestoresVolume(\"sfx\")",
+          "Status": "Passed",
+          "Duration": "00:00:00.0210000"
+        }
+      ]
+    }
+  },
+  "scope": "Existing AudioButtonTrigger/AudioTriggerBase only; preserves legacy click default; no game-specific component"
+}

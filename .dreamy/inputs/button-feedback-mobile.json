@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "taskId": "button-feedback-mobile",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.dreamy.ui/Runtime/Button/UIButtonFeedback.cs",
+    "LocalPackages/com.dreamy.ui/Runtime/Button/UIButtonFeedbackDefaults.cs"
+  ],
+  "objective": "Fix ScrollRect feedback cancellation, use SoftPress default, and add global reduced motion",
+  "nextAction": "Implemented; 30 EditMode tests passed. Separate _ServiceManager PlayMode cleanup failure recorded in docs/evidence/ui/button-feedback-mobile/verification.json"
+}

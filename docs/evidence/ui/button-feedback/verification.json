@@ -1,0 +1,41 @@
+{
+  "taskId": "ui-button-feedback",
+  "status": "pass",
+  "unityVersion": "6000.4.12f1",
+  "packageBase": "com.dreamy.ui 1.2.0 + unreleased button changes",
+  "tests": {
+    "total": 60,
+    "passed": 60,
+    "failed": 0,
+    "buttonEditModeCases": 15,
+    "realLifecycleEnterExitPlayModeCases": 1,
+    "existingTweenRegressionCases": 44,
+    "receipt": "tests.json"
+  },
+  "observedFailures": [
+    {
+      "signature": "EditMode fixture skipped runtime MonoBehaviour OnEnable, causing 11/14 initial button assertions to fail",
+      "resolution": "Explicit lifecycle dispatch in EditMode fixtures, plus real EnterPlayMode lifecycle regression; final 60/60 passed"
+    },
+    {
+      "signature": "MCP tests-run interrupted once by plugin domain reload",
+      "resolution": "Read editor/testResults, waited for ready state, then reran relevant tests successfully"
+    }
+  ],
+  "visual": {
+    "method": "Actual Unity uGUI Camera.Render in a temporary additive scene, manual sampling of actual component sequences; scene closed without saving",
+    "states": [
+      "rest",
+      "hold",
+      "release at 0.06 seconds"
+    ],
+    "path": ".dreamy/visual-review/runs/2a55c0b5-4fd9-4438-b29c-435ef518d759/button-feedback.png",
+    "limits": "Sampled states, not a normal-speed video or device/touch review"
+  },
+  "limitations": [
+    "Audio/haptics exposed as optional UnityEvent integration hooks; no device haptic validation",
+    "Existing project prefabs/scenes intentionally not migrated; add the opt-in component and choose an inner Visual Target",
+    "No device build or hardware input latency/profile claim"
+  ],
+  "lessonRecord": "degraded: CLI lessons record failed with Cannot read properties of undefined (reading localeCompare); observed failures retained in this file and .dreamy/inputs/ui-button-feedback-failure.json"
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "button-feedback-mobile-main-scene-cleanup",
+  "taskId": "button-feedback-mobile",
+  "operation": "unity",
+  "outcome": "fail",
+  "signature": "Entering/exiting PlayMode reports uncleaned _ServiceManager during scene close; reproduced after opening an empty scene",
+  "evidenceRefs": [
+    "/tmp/button-feedback-mobile-all.json"
+  ],
+  "scope": "Editor/PlayMode cleanup lifecycle; empty-scene isolation did not resolve; do not suppress log"
+}

@@ -1,0 +1,51 @@
+{
+  "taskId": "package-maintenance-2026-12-24",
+  "timestamp": "2026-12-24T08:38:08.927582+00:00",
+  "status": "version-preparation-complete",
+  "packages": {
+    "com.dreamy.ui": {
+      "version": "1.3.0",
+      "commit": "2171ab201f769f12bc16cae86894961bd2d09e63",
+      "newCommitThisTask": true,
+      "clean": true
+    },
+    "com.dreamy.debugger": {
+      "version": "0.3.0-preview.7",
+      "commit": "68e45bd95c68a63b9a8d1249446943bf482457fe",
+      "newCommitThisTask": true,
+      "clean": true
+    },
+    "com.dreamy.audio": {
+      "version": "1.1.1",
+      "commit": "be702b6f2edf7944489b494e0cf0ed4af0148e70",
+      "newCommitThisTask": false,
+      "clean": true
+    }
+  },
+  "archives": {
+    "com.dreamy.ui-1.3.0.tgz": {
+      "sha256": "8c631db65de008f83109b351d791904a5ee6af6e90a4cf75b3c680e1c00362f7",
+      "entries": 198,
+      "contentMatchesCommittedSource": true
+    },
+    "com.dreamy.debugger-0.3.0-preview.7.tgz": {
+      "sha256": "f86008d52fbbed52d3165fac09ce8013a01cd147fa7dc5427ad58a4b9be94bb2",
+      "entries": 1092,
+      "contentMatchesCommittedSource": true
+    }
+  },
+  "checks": {
+    "manifestRuntimeVersion": "2/2 passed; version-tests.json",
+    "relayUnitTests": "29/29 passed; relay-tests.log",
+    "uiFeedbackBehavior": "30/30 EditMode; source fingerprints match docs/evidence/ui/button-feedback-mobile/verification.json",
+    "metadata": "Debugger archive metadata gate passed; UI required source/metas and nine sample presets present",
+    "packaging": "npm pack --ignore-scripts; all archive file bytes match committed source"
+  },
+  "limits": [
+    "No new tags, push, registry publishing or store/device certification",
+    "Existing UI Enter/Exit PlayMode gate remains degraded by uncleaned _ServiceManager",
+    "Debugger remains an internal preview with distribution, device and performance gates open",
+    "Audio already versioned/published as 1.1.1; root only records its current revision",
+    "Existing workspace changes included as requested, including project assets, MCP/NuGet, generated skills, Sirenix removals and settings"
+  ]
+}

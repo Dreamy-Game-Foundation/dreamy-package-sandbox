@@ -30,6 +30,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38d8c1e2b942447a8e425a434326091e
+    m_Address: Panel/RateUsPanel.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b7e0764be18d1f8ce9ef42d319948843
     m_Address: Panel/CoinSuggestionPanel.prefab
     m_ReadOnly: 0

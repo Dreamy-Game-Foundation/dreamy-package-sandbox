@@ -1,0 +1,29 @@
+{
+  "taskId": "ui-button-feedback-library",
+  "status": "pass",
+  "tests": {
+    "total": 64,
+    "passed": 64,
+    "failed": 0,
+    "receipt": "tests.json",
+    "coverage": "19 button EditMode cases, one EnterPlayMode/ExitPlayMode lifecycle case, 44 tween regressions"
+  },
+  "assets": {
+    "library": "Assets/Resources/Dreamy/UI/ButtonFeedbackDefaults.asset",
+    "presets": "Assets/Resources/Dreamy/UI/ButtonFeedbackPresets",
+    "count": 6,
+    "default": "SoftPress"
+  },
+  "changes": [
+    "Preserve existing library script/meta and resource path; add list plus default selection",
+    "Six independent project-owned editable feedback preset assets",
+    "Remove all UIButtonFeedback UnityEvents/callbacks and Inspector hooks",
+    "Leave UIButtonBase and business click/cooldown logic unchanged",
+    "Keep local Customize override and default assignment for new components only"
+  ],
+  "limitations": [
+    "No new Inspector screenshot or device visual verification",
+    "Provisional callback bindings intentionally retired",
+    "User changes to other assets and packages retained"
+  ]
+}

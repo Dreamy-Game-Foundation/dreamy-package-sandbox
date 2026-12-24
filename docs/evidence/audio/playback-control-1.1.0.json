@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "taskId": "audio-playback-control-110",
+  "package": "com.dreamy.audio",
+  "version": "1.1.0",
+  "baseCommit": "4b9fd85",
+  "scope": "User-authorized sandbox package API work; ArmyTactics integration remains a separate active task.",
+  "status": "verified-in-sandbox",
+  "changes": [
+    "Optional request pitch/randomPitch/priority and initial gain/fade-in bypass",
+    "Reversible per-handle normalized gain independent of bus/asset/envelope",
+    "Opt-in per-bus reserved-slot admission, with20/24 as configured example",
+    "No variant advancement/cooldown on bus/pool rejection",
+    "Paused one-shot retention"
+  ],
+  "verification": {
+    "roslynCompile": {
+      "status": "pass",
+      "assemblies": [
+        "Dreamy.Audio.Runtime",
+        "Dreamy.Audio.Runtime.Components",
+        "Dreamy.Audio.Tests.PlayMode"
+      ],
+      "unityVersionReferences": "6000.4.12f1",
+      "notUnityRuntimeExecution": true
+    },
+    "unityTests": {
+      "status": "pass",
+      "transport": "IvanMurzak MCP http://127.0.0.1:29032/mcp",
+      "project": "/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox",
+      "unityVersion": "6000.4.12f1",
+      "editMode": {
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "playback-control-1.1.0-editmode.json"
+      },
+      "playMode": {
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "evidence": "playback-control-1.1.0-playmode.json"
+      }
+    },
+    "editorCompile": {
+      "status": "pass",
+      "scriptCompilationFailed": false,
+      "compiling": false,
+      "postTestConsoleErrors": 0,
+      "scene": "Assets/_Project/Scenes/BootstrapScene.unity",
+      "sceneDirty": false,
+      "playing": false,
+      "remainingWarnings": "Other packages: missing meta folders, debugger EventSystem fallback and Unity Localization SerializeReference warning.",
+      "resolvedPackageVersion": "1.1.0"
+    },
+    "diffCheck": "pass (audio package repository only; unrelated sandbox prefab whitespace remains outside scope)"
+  },
+  "sourceHashes": {
+    "Runtime/Playback/AudioPlaybackOptions.cs": "eea2e92f73ada73e7362cf53a4988eadd4e19686ac1fe1b1c3198977c34b061d",
+    "Runtime/Contracts/IAudioPlaybackControl.cs": "931db3dea182cc67ac4e2ddada736f39de0d04a1ed927eda7bf7c2feb9f255b7",
+    "Runtime/Services/AudioService.cs": "008d49e99b87cad746a68a88f325222f3f90d4a1de3fe932d5cc1633c625af8b",
+    "Runtime/Catalog/AudioFileObject.cs": "116e15dcb2c22c64291b4c6b8b82638e4034fc794d82c63b6096060a1cced281",
+    "Runtime/Catalog/AudioEnums.cs": "efbf1ee4ecefd12d5215769cba5b2005b51a653a82b8fc42a2d00212533f87cd",
+    "Tests/PlayMode/AudioPlaybackControlTests.cs": "668b2c0486eb589b2a6c90f5781e9504108c8be765e82b68ea0b22cc03862e46",
+    "package.json": "9b5780892044e8f219a27efdc4d4270fcd0d1f15060f0af8ed3e57016744d035",
+    "README.md": "3bb7b09d8d2d742975b9bcad8343104f14e44f046a168fccd9e27a92225329e2",
+    "CHANGELOG.md": "61fe205ab1928b293af15bef969aed329ee354f75d2c0569c67b70cc1c4d8785"
+  },
+  "limits": [
+    "No package commit/tag/push yet.",
+    "No consumer/native-game/device/build acceptance claimed.",
+    "No changes to ArmyTactics package dependency."
+  ],
+  "verifiedAt": "2026-12-10T09:12:30.741895+00:00"
+}

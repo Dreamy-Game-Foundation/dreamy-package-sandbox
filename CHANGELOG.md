@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+### 2026-12-24 — UI feedback, package versions and sandbox snapshot
+
+- Prepare Dreamy UI 1.3.0 with nine visual-only feedback presets, default library/customization/reset, unscaled lifecycle handling, ScrollRect drag cancellation and global Reduce Motion. Use SoftPress for new assignments in the sandbox; preserve existing presets and Button callbacks.
+- Advance Dreamy Debugger to 0.3.0-preview.7 for the existing Scene inspection, screenshot/reporting and relay setup candidate. Synchronize runtime and diagnostic version labels; keep device/performance/distribution gates open.
+- Record the already versioned Audio 1.1.1 revision and its published playback-control and button-trigger changes without another version bump.
+- Fix the Rate Us Addressables entry and Foundation feedback definition binding; retain repair command and regression fixtures. Include panel visuals, imported presets/samples and verification evidence.
+- Snapshot existing MCP 2.2.0/NuGet updates, Coplay dependency, generated agent skills, Sirenix removal, font/prefab changes and Unity project settings as requested. Preserve imported sample version folders.
+- Latest UI evidence: 30/30 focused EditMode checks passed; Enter/Exit PlayMode reports uncleaned _ServiceManager even after empty-scene isolation. No physical Android/iOS or performance certification. Commit preparation does not create tags or push.
+
 ### 2026-12-01 — Dreamy UI 1.2.0 và IvanMurzak MCP
 
 - Upgrade Dreamy UI to 1.2.0: opt-in unscaled tween playback for pause UI with Auto/Manual overrides, show/hide delays, stagger and combined effects. Preserve existing scaled defaults.

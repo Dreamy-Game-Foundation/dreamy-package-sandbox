@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-button-feedback-library",
+  "status": "complete",
+  "objective": "Separate preset assets in one library with selectable default; remove all feedback callbacks",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/button-feedback/library/verification.json"
+}

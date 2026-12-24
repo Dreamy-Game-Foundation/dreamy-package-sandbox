@@ -1,0 +1,25 @@
+{
+  "taskId": "ui-button-feedback-default-ux",
+  "status": "pass",
+  "unityVersion": "6000.4.12f1",
+  "tests": {
+    "total": 64,
+    "passed": 64,
+    "failed": 0,
+    "breakdown": "19 button EditMode + 1 real EnterPlayMode/ExitPlayMode lifecycle + 44 existing tween regressions",
+    "receipt": "tests.json"
+  },
+  "behavior": [
+    "Preset assets remain separate per feedback kind",
+    "Project default is assigned only to new/missing component references",
+    "Existing explicit presets survive changes to project default",
+    "Customize copies preset values into local settings; asset remains unchanged",
+    "UIButtonBase/onClick/cooldown remain untouched"
+  ],
+  "projectConfig": "Assets/Resources/Dreamy/UI/ButtonFeedbackDefaults.asset",
+  "limitations": [
+    "Orca computer provider reports observation.screenshot=false; no new Inspector screenshot or light/dark/narrow-width visual validation",
+    "No device haptic testing",
+    "Existing unrelated project/package changes preserved; no push requested"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "taskId": "package-maintenance-2026-12-24",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.dreamy.ui/package.json",
+    "LocalPackages/com.dreamy.debugger/package.json",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "objective": "Update package versions/changelogs and commit all workspace changes",
+  "nextAction": "Package commits prepared and checks passed; parent commit records the full snapshot. No push requested."
+}

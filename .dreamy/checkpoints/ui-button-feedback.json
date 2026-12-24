@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "taskId": "ui-button-feedback",
+  "status": "complete",
+  "objective": "Decouple pointer feedback from BaseButton clicks; auto-load visual/default preset on Reset",
+  "nextAction": null,
+  "verification": "docs/evidence/ui/button-feedback/decoupled-verification.json"
+}

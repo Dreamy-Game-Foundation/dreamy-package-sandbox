@@ -4,6 +4,18 @@
 `LocalPackages/`. Unity Package Manager tham chiếu chúng bằng đường dẫn local
 trong `Packages/manifest.json`, nên cần khởi tạo submodule trước khi mở project.
 
+## Cập nhật package — 2026-12-24
+
+- **Dreamy UI 1.3.0:** button feedback độc lập với click, chín preset asset riêng, preset library/default, Customize và Reset. Default project là SoftPress; đổi default chỉ áp dụng cho nút mới. Reduce Motion tắt chuyển động feedback toàn bộ nút, vẫn giữ click và màu trạng thái. Kéo ScrollRect không phát click rebound. Xem [hướng dẫn UI](LocalPackages/com.dreamy.ui/README.md).
+- **Dreamy Audio 1.1.1:** đồng bộ revision đã phát hành cho playback control, request options/voice admission và pointer-down/submit/long-release của AudioButtonTrigger. Giữ version hiện có vì package đã có changelog và tag tương ứng.
+- **Dreamy Debugger 0.3.0-preview.7:** ghi nhận Scene inspection, screenshot/reporting và relay setup candidate; đồng bộ manifest/runtime version. Đây là preview nội bộ, chưa xác nhận đủ device/performance hoặc quyền phân phối thương mại. Xem [release notes](LocalPackages/com.dreamy.debugger/Documentation~/RELEASE.md).
+
+Foundation panel minh họa nhiều feedback khác nhau, giữ click bindings và animate Visual con. Sửa Addressables key của Rate Us và bind FeedbackDefinition trực tiếp để tránh null khi bấm Feedback. Imported sample giữ nguyên thư mục phiên bản tại thời điểm import; không tự ghi đè khi tăng package version.
+
+Kiểm chứng UI gần nhất: **30/30 EditMode pass**. Test vào/ra Play Mode gặp lỗi dọn `_ServiceManager`, kể cả sau khi mở scene trống; chưa xác nhận gate này hoặc touch/performance trên thiết bị. Xem [evidence UI](docs/evidence/ui/button-feedback-mobile/verification.json) và [kiểm tra Rate Us/Feedback](docs/evidence/ui/rate-us-feedback-fix/verification.json).
+
+Manifest hiện dùng IvanMurzak MCP **2.2.0** và vẫn có Coplay MCP. Phần thiết lập 1.17.0 bên dưới là lịch sử; kiểm tra manifest/lock và đúng project trước thao tác Editor. Bản cập nhật này chuẩn bị version và commit local, không tạo tag hay push.
+
 ## UI 1.2.0 và Unity MCP — 2026-12-01
 
 Dreamy UI **1.2.0** thêm **Ignore Time Scale** trong preset và override Auto/Manual để Show/Hide, delay/stagger, MoveFade/ScaleFade vẫn chạy khi `Time.timeScale = 0`. Mặc định tắt; asset hiện có giữ hành vi scaled time. Xem [README UI](LocalPackages/com.dreamy.ui/README.md).

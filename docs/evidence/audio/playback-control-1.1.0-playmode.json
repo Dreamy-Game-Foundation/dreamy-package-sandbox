@@ -1,0 +1,108 @@
+{
+  "tool": "IvanMurzak tests-run",
+  "project": "/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox",
+  "unityVersion": "6000.4.12f1",
+  "assembly": "Dreamy.Audio.Tests.PlayMode",
+  "result": {
+    "Summary": {
+      "Status": "Passed",
+      "TotalTests": 18,
+      "PassedTests": 18,
+      "FailedTests": 0,
+      "SkippedTests": 0,
+      "Duration": "00:00:00.3907580"
+    },
+    "Results": [
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AdmissionDefaultsToOffAndReconfigurationDoesNotStopExistingVoices",
+        "Status": "Passed",
+        "Duration": "00:00:00.0290000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AdmissionReservesFourOfTwentyFourSfxSlotsWithoutStealingOrLimitingMusic",
+        "Status": "Passed",
+        "Duration": "00:00:00.0160000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.AttachedAndPositionedPlaybackUseTheSameRequestPolicies",
+        "Status": "Passed",
+        "Duration": "00:00:00.0270000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.DefaultOptionsPreserveFadeInWhileManualInitialGainCanSkipIt",
+        "Status": "Passed",
+        "Duration": "00:00:00.0150000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.InvalidPoliciesAndGainFailBeforePlayback",
+        "Status": "Passed",
+        "Duration": "00:00:00.0060000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.KeyAndDirectRequestsShareAdmissionCooldownAndSequentialVariants",
+        "Status": "Passed",
+        "Duration": "00:00:00.0140000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.MutedAndInstanceRejectedRequestsPreserveTheNextVariant",
+        "Status": "Passed",
+        "Duration": "00:00:00.0230000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.NullSelectedVariantReturnsItsRentedSourceAndPreservesVariantState",
+        "Status": "Passed",
+        "Duration": "00:00:00.0220000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.OptionalControlReportsUnavailableServiceKeyAndFileWithoutThrowing",
+        "Status": "Passed",
+        "Duration": "00:00:00.0030000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.PausedVoiceRetainsHandleAndGainAutomationUntilResume",
+        "Status": "Passed",
+        "Duration": "00:00:00.0130000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RejectedPoolOrBusRequestDoesNotAdvanceVariantOrConsumeCooldown(True)",
+        "Status": "Passed",
+        "Duration": "00:00:00.0120000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RejectedPoolOrBusRequestDoesNotAdvanceVariantOrConsumeCooldown(False)",
+        "Status": "Passed",
+        "Duration": "00:00:00.0220000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RequestOverridesDoNotMutateAssetAndLegacyRequestStillUsesAuthoredSettings",
+        "Status": "Passed",
+        "Duration": "00:00:00.0250000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.RequestRandomPitchOverridesBothDisabledAndEnabledContexts",
+        "Status": "Passed",
+        "Duration": "00:00:00.0150000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioPlaybackControlTests.ReversibleGainKeepsTheSameVoiceAndCombinesWithMuteBusAndStopFade",
+        "Status": "Passed",
+        "Duration": "00:00:00.0230000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.DreamyAudio_Service_IsAvailable",
+        "Status": "Passed",
+        "Duration": "00:00:00.0010000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.SetVolume_UpdatesPlayingSourcesWithoutMixer_AndRestoresVolume(\"music\")",
+        "Status": "Passed",
+        "Duration": "00:00:00.0320000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioRuntimeSmokeTests.SetVolume_UpdatesPlayingSourcesWithoutMixer_AndRestoresVolume(\"sfx\")",
+        "Status": "Passed",
+        "Duration": "00:00:00.0210000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "command": "rql",
+  "data": {
+    "tool": "rql-query",
+    "result": {
+      "status": "success",
+      "content": [
+        {
+          "type": "text",
+          "text": "[1/2] editor | select projectPath isPlaying isCompiling\n1 result\nprojectPath|isPlaying|isCompiling\n/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox|false|false\n\n[2/2] scenes | select path isDirty\n1 result\npath|isDirty\nAssets/_Project/Scenes/BootstrapScene.unity|false",
+          "data": null,
+          "mimeType": "text/plain",
+          "resource": null
+        }
+      ]
+    },
+    "editor": {}
+  },
+  "errors": [],
+  "warnings": []
+}

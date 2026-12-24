@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "command": "run-tool",
+  "data": {
+    "tool": "tests-run",
+    "result": {
+      "status": "success",
+      "structured": {
+        "result": {
+          "Summary": {
+            "Status": "Failed",
+            "TotalTests": 30,
+            "PassedTests": 28,
+            "FailedTests": 2,
+            "SkippedTests": 0,
+            "Duration": "00:00:01.5649770"
+          },
+          "Results": [
+            {
+              "Name": "Dreamy.UI.Tests.Editor.UIButtonFeedbackTests.ScrollRectDrag_CancelsPressWithoutClickRebound(Pop)",
+              "Status": "Failed",
+              "Duration": "00:00:00.0160000",
+              "Message": "System.NullReferenceException : Object reference not set to an instance of an object",
+              "StackTrace": "  at UnityEngine.EventSystems.PointerInputModule.ProcessDrag (UnityEngine.EventSystems.PointerEventData pointerEvent) [0x0001f] in ./Library/PackageCache/com.unity.ugui@80c574892b7a/Runtime/UGUI/EventSystem/InputModules/PointerInputModule.cs:359 \n  at Dreamy.UI.Tests.Editor.FeedbackDragInputModule.Drag (UnityEngine.EventSystems.PointerEventData pointer) [0x00000] in ./LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackTests.cs:14 \n  at Dreamy.UI.Tests.Editor.UIButtonFeedbackTests.ScrollRectDrag_CancelsPressWithoutClickRebound (Dreamy.UI.ButtonFeedbackMotion motion) [0x000c9] in ./LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackTests.cs:417 \n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1bdc97936f564eb98deb7626cd2dd805>:0 "
+            },
+            {
+              "Name": "Dreamy.UI.Tests.Editor.UIButtonFeedbackTests.ScrollRectDrag_CancelsPressWithoutClickRebound(Jelly)",
+              "Status": "Failed",
+              "Duration": "00:00:00.0020000",
+              "Message": "System.NullReferenceException : Object reference not set to an instance of an object",
+              "StackTrace": "  at UnityEngine.EventSystems.PointerInputModule.ProcessDrag (UnityEngine.EventSystems.PointerEventData pointerEvent) [0x0001f] in ./Library/PackageCache/com.unity.ugui@80c574892b7a/Runtime/UGUI/EventSystem/InputModules/PointerInputModule.cs:359 \n  at Dreamy.UI.Tests.Editor.FeedbackDragInputModule.Drag (UnityEngine.EventSystems.PointerEventData pointer) [0x00000] in ./LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackTests.cs:14 \n  at Dreamy.UI.Tests.Editor.UIButtonFeedbackTests.ScrollRectDrag_CancelsPressWithoutClickRebound (Dreamy.UI.ButtonFeedbackMotion motion) [0x000c9] in ./LocalPackages/com.dreamy.ui/Tests/Editor/UIButtonFeedbackTests.cs:417 \n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\n  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <1bdc97936f564eb98deb7626cd2dd805>:0 "
+            }
+          ]
+        }
+      }
+    },
+    "editor": {}
+  },
+  "errors": [],
+  "warnings": []
+}

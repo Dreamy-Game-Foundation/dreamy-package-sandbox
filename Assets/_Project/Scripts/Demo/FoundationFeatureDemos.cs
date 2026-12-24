@@ -25,6 +25,7 @@ namespace Dreamy.Template.Demo
         [SerializeField] private ProgressionDemoPanel progressionPrefab;
         [SerializeField] private LuckyWheelPanel luckyWheelPrefab;
         [SerializeField] private EconomyDemoPanel economyPrefab;
+        [SerializeField] private FeedbackDefinition buttonFeedback;
         private FoundationDemoPanel boundPanel;
         private UIPanel activePanel;
         private CancellationTokenSource lifetime;
@@ -75,9 +76,13 @@ namespace Dreamy.Template.Demo
         private void OpenFeedback()
         {
             var host = GameInstaller.Feedback;
-            if (!host || !boundPanel) return;
-            var definitions = host.GetComponent<Dreamy.Feedback.Samples.FeedbackSampleDefinitions>();
-            host.Feedback.Play(FeedbackRequestBuilder.For(definitions.ButtonClick)
+            if (!host || !host.IsInitialized || !boundPanel) return;
+            if (!buttonFeedback)
+            {
+                Debug.LogWarning("Foundation feedback preset is not configured.", this);
+                return;
+            }
+            host.Feedback.Play(FeedbackRequestBuilder.For(buttonFeedback)
                 .From(boundPanel).To(boundPanel.transform).Build());
         }
         private void OpenEconomy() => Open(economyPrefab, panel => panel.Configure(

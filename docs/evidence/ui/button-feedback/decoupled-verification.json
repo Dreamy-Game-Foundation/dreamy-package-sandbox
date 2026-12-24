@@ -1,0 +1,31 @@
+{
+  "taskId": "ui-button-feedback",
+  "status": "pass",
+  "scope": "Pointer-only feedback decoupled from UIButtonBase; Reset/default reference loading",
+  "tests": {
+    "total": 62,
+    "passed": 62,
+    "failed": 0,
+    "buttonEditMode": 17,
+    "realPlayModeLifecycle": 1,
+    "existingTweenRegressions": 44,
+    "receipt": "decoupled-tests.json"
+  },
+  "verification": [
+    "Reset resolves Visual child, then child graphic, then self",
+    "Default SoftPress asset resolves through Resources/Dreamy/UI/ButtonFeedbackDefault",
+    "Explicit target/preset references survive LoadDefaultReferences",
+    "Button.onClick and BaseButton cooldown do not trigger or depend on feedback",
+    "Pause, release, exit, cancellation, disable/reopen and transform restore verified"
+  ],
+  "observedFailure": {
+    "receipt": "decoupled-initial-tests.json",
+    "detail": "Initial run 61/62: coroutine asserted before component Update after interactable=false",
+    "resolution": "Allow realtime frame processing before asserting restoration; fresh 62/62 passed"
+  },
+  "limitations": [
+    "Keyboard/controller click motion deliberately outside pointer-only scope",
+    "No new visual or device/haptic review in this refactor; prior rendered states are historical evidence",
+    "Existing user prefab edits/imported samples were preserved"
+  ]
+}

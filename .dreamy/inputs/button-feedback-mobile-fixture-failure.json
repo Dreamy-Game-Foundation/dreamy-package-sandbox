@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "button-feedback-mobile-editmode-module-init",
+  "taskId": "button-feedback-mobile",
+  "operation": "unity",
+  "outcome": "fail",
+  "signature": "PointerInputModule.ProcessDrag NullReferenceException: EditMode fixture must invoke module OnEnable",
+  "evidenceRefs": [
+    "/tmp/button-feedback-mobile-editmode.json"
+  ]
+}

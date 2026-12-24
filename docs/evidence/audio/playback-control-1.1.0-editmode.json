@@ -1,0 +1,108 @@
+{
+  "tool": "IvanMurzak tests-run",
+  "project": "/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox",
+  "unityVersion": "6000.4.12f1",
+  "assembly": "Dreamy.Audio.Tests.EditMode",
+  "result": {
+    "Summary": {
+      "Status": "Passed",
+      "TotalTests": 18,
+      "PassedTests": 18,
+      "FailedTests": 0,
+      "SkippedTests": 0,
+      "Duration": "00:00:05.2655170"
+    },
+    "Results": [
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.GenerateLibrary_EmitsStringIds",
+        "Status": "Passed",
+        "Duration": "00:00:00.0080000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.ToIdentifier_ConvertsGroupedKeyToPascalName",
+        "Status": "Passed",
+        "Duration": "00:00:00.0020000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyGeneratorTests.TryValidateLibrary_RejectsDuplicateRuntimeId",
+        "Status": "Passed",
+        "Duration": "00:00:00.0010000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyTests.AddMissingCasualDefaultBuses_DoesNotReplaceExistingBus",
+        "Status": "Passed",
+        "Duration": "00:00:00.0020000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_BackingFields_AreWritableForUnitySerialization",
+        "Status": "Passed",
+        "Duration": "00:00:00.0010000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_WithLibraryAndKey_IsValid",
+        "Status": "Passed",
+        "Duration": "00:00:00.0020000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyTests.AudioKey_WithWhitespace_IsInvalid",
+        "Status": "Passed",
+        "Duration": "00:00:00"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioKeyTests.NewProfile_HasCasualDefaultBuses",
+        "Status": "Passed",
+        "Duration": "00:00:00.0010000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(CompressedInMemory)",
+        "Status": "Passed",
+        "Duration": "00:00:00.4990000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(Streaming)",
+        "Status": "Passed",
+        "Duration": "00:00:00.4740000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImportedClip_OnlyReadsLoadedDecompressedSamples(DecompressOnLoad)",
+        "Status": "Passed",
+        "Duration": "00:00:00.3800000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_ProceduralClipHasSafeFallback",
+        "Status": "Passed",
+        "Duration": "00:00:00.0780000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(CompressedInMemory,1)",
+        "Status": "Passed",
+        "Duration": "00:00:00.6130000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(CompressedInMemory,2)",
+        "Status": "Passed",
+        "Duration": "00:00:00.6090000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(Streaming,1)",
+        "Status": "Passed",
+        "Duration": "00:00:00.5650000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(Streaming,2)",
+        "Status": "Passed",
+        "Duration": "00:00:00.5770000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(DecompressOnLoad,1)",
+        "Status": "Passed",
+        "Duration": "00:00:00.5630000"
+      },
+      {
+        "Name": "Dreamy.Audio.Tests.AudioTimelineFallbackTests.ImporterWaveform_WorksWithoutLoadingOrChangingClip(DecompressOnLoad,2)",
+        "Status": "Passed",
+        "Duration": "00:00:00.5570000"
+      }
+    ]
+  }
+}

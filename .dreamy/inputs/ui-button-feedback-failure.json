@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "button-feedback-editmode-lifecycle-fixture",
+  "taskId": "ui-button-feedback",
+  "operation": "test-editmode",
+  "outcome": "fail",
+  "signature": "EditMode fixture omitted runtime MonoBehaviour OnEnable; 11 initial button assertions failed. Fixed fixture and verified 60/60 matching button+tween tests.",
+  "observedAt": "2026-12-01T10:14:10.660280+00:00"
+}

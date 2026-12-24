@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb2314a55baf45da954d379c1f7978c7, type: 3}
+  m_Name: None
+  m_EditorClassIdentifier:
+  settings:
+    Motion: 0
+    Intensity: 1
+    PressDuration: 0.075
+    ReleaseDuration: 0.2
+    Depth: 4
+    IgnoreTimeScale: 1

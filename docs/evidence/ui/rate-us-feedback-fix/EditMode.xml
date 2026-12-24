@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.5418587">
+  <test-suite type="TestSuite" id="1000" name="DreamyTemplateProject" fullname="DreamyTemplateProject" runstate="Runnable" testcasecount="926" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.541859" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1974" name="Foundation.PanelRegression.Editor.Tests.dll" fullname="/run/media/tutrinh/NewData/Unity Project/Dreamy Foundation/dreamy-package-sandbox/Library/ScriptAssemblies/Foundation.PanelRegression.Editor.Tests.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.471596" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2236127" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1975" name="Dreamy" fullname="Dreamy" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.470611" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1976" name="Template" fullname="Dreamy.Template" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.469837" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1977" name="Tests" fullname="Dreamy.Template.Tests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.469030" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1971" name="FoundationPanelRegressionTests" fullname="Dreamy.Template.Tests.FoundationPanelRegressionTests" classname="Dreamy.Template.Tests.FoundationPanelRegressionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.467838" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1972" name="RateUsKey_ResolvesToExistingPrefabWithValidControls" fullname="Dreamy.Template.Tests.FoundationPanelRegressionTests.RateUsKey_ResolvesToExistingPrefabWithValidControls" methodname="RateUsKey_ResolvesToExistingPrefabWithValidControls" classname="Dreamy.Template.Tests.FoundationPanelRegressionTests" runstate="Runnable" seed="1482616606" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:48Z" duration="0.051390" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1973" name="RateUsLoadAndFeedbackButton_WorkWithProductionRig" fullname="Dreamy.Template.Tests.FoundationPanelRegressionTests.RateUsLoadAndFeedbackButton_WorkWithProductionRig" methodname="RateUsLoadAndFeedbackButton_WorkWithProductionRig" classname="Dreamy.Template.Tests.FoundationPanelRegressionTests" runstate="Runnable" seed="1165895796" result="Passed" start-time="2026-12-24 08:03:48Z" end-time="2026-12-24 08:03:53Z" duration="4.399882" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[A meta data file (.meta) exists but its folder 'Packages/com.dreamy.core/Documentation~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.core/Samples~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.feedback/Documentation~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.feedback/Samples~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.core/Documentation~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.core/Samples~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.feedback/Documentation~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+A meta data file (.meta) exists but its folder 'Packages/com.dreamy.feedback/Samples~' can't be found, and has been created. Empty directories cannot be stored in version control, so it's assumed that the meta data file is for an empty directory in version control. When moving or deleting folders outside of Unity, please ensure that the corresponding .meta file is moved or deleted along with it.
+[ThunderPunchDebugger] No EventSystem found in scene - creating a default one. Disable this behaviour in Window -> ThunderPunchDebugger -> Settings Window -> Advanced)
+[ThunderPunchDebugger] Bug Report handler set to ThunderPunch.Debugger.DebuggerRuntime+OutboxReportHandler
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: /home/tutrinh/.config/unity3d/DefaultCompany/DreamyTemplateProject/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "audio-playback-control-110",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.dreamy.audio/Runtime/Playback/AudioPlaybackOptions.cs",
+    "LocalPackages/com.dreamy.audio/Runtime/Contracts/IAudioPlaybackControl.cs",
+    "LocalPackages/com.dreamy.audio/Runtime/Services/AudioService.cs",
+    "LocalPackages/com.dreamy.audio/Runtime/Catalog/AudioFileObject.cs",
+    "LocalPackages/com.dreamy.audio/Runtime/Catalog/AudioEnums.cs",
+    "LocalPackages/com.dreamy.audio/Tests/PlayMode/AudioPlaybackControlTests.cs",
+    "LocalPackages/com.dreamy.audio/package.json",
+    "LocalPackages/com.dreamy.audio/README.md",
+    "LocalPackages/com.dreamy.audio/CHANGELOG.md"
+  ],
+  "objective": "Implement approved Dreamy Audio playback control API in sandbox, bump1.1.0, changelog/docs and package tests",
+  "nextAction": "Sandbox package 1.1.0 verified:18 EditMode and18 PlayMode passed; package commit/tag/push and ArmyTactics consumer integration not performed."
+}

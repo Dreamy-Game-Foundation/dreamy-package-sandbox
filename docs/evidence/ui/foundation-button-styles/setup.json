@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "command": "exec",
+  "data": {
+    "output": "19 results\nbutton|style|visual|clickCount\nToggleButton|SoftPress|SafeArea/ToggleButton/Visual|0\nAddScoreButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow0/AddScoreButton/Visual|0\nDamageButton|Punch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow0/DamageButton/Visual|0\nHealButton|Jelly|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow1/HealButton/Visual|0\nSaveButton|DepthPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow1/SaveButton/Visual|0\nLoadButton|SquashStretch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow2/LoadButton/Visual|0\nShopButton|Lift|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow2/ShopButton/Visual|0\nDailyRewardButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow3/DailyRewardButton/Visual|0\nSoundButton|Punch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow3/SoundButton/Visual|0\nSettingsButton|SoftPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow4/SettingsButton/Visual|0\nRateUsButton|Tilt|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow4/RateUsButton/Visual|0\nMissionsButton|Lift|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow5/MissionsButton/Visual|0\nProgressionButton|SquashStretch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow5/ProgressionButton/Visual|0\nLuckyWheelButton|Jelly|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow6/LuckyWheelButton/Visual|0\nTutorialButton|SoftPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow6/TutorialButton/Visual|0\nEconomyButton|DepthPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow7/EconomyButton/Visual|0\nFeedbackButton|Tilt|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/FeedbackRow/FeedbackButton/Visual|0\nOnlineRewardButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/OnlineRewardRow/OnlineRewardButton/Visual|0\nCloseButton|SoftPress|SafeArea/CloseButton/Visual|0",
+    "result": {
+      "status": "success",
+      "content": [
+        {
+          "type": "text",
+          "text": "19 results\nbutton|style|visual|clickCount\nToggleButton|SoftPress|SafeArea/ToggleButton/Visual|0\nAddScoreButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow0/AddScoreButton/Visual|0\nDamageButton|Punch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow0/DamageButton/Visual|0\nHealButton|Jelly|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow1/HealButton/Visual|0\nSaveButton|DepthPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow1/SaveButton/Visual|0\nLoadButton|SquashStretch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow2/LoadButton/Visual|0\nShopButton|Lift|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow2/ShopButton/Visual|0\nDailyRewardButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow3/DailyRewardButton/Visual|0\nSoundButton|Punch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow3/SoundButton/Visual|0\nSettingsButton|SoftPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow4/SettingsButton/Visual|0\nRateUsButton|Tilt|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow4/RateUsButton/Visual|0\nMissionsButton|Lift|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow5/MissionsButton/Visual|0\nProgressionButton|SquashStretch|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow5/ProgressionButton/Visual|0\nLuckyWheelButton|Jelly|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow6/LuckyWheelButton/Visual|0\nTutorialButton|SoftPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow6/TutorialButton/Visual|0\nEconomyButton|DepthPress|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/ButtonRow7/EconomyButton/Visual|0\nFeedbackButton|Tilt|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/FeedbackRow/FeedbackButton/Visual|0\nOnlineRewardButton|Pop|SafeArea/Card/FeatureScroll/Viewport/BtnGroup/OnlineRewardRow/OnlineRewardButton/Visual|0\nCloseButton|SoftPress|SafeArea/CloseButton/Visual|0",
+          "data": null,
+          "mimeType": "text/plain",
+          "resource": null
+        }
+      ]
+    },
+    "editor": {
+      "source": "running"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

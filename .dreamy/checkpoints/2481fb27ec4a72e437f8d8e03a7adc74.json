@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase6-responsive",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/VisualThemeTests.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/DropdownResizeGuard.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/PresentationAssets.cs"
+  ],
+  "sourceFingerprint": "f5d538a818f9f40228d940b1f905e823f54bc5f874741474d4de0fc3f50f4080",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Verify small phone layouts and reverse notch rotation; fix observed UI regressions without player builds",
+  "nextAction": "Slice complete: shared dropdown tests 2/2; SE and reverse-notch Simulator 1/1 each; 44 captures; restored clean Editor. Next keyboard/focus, wider 320x568 matrix and measured performance; no builds.",
+  "updatedAt": "2026-12-01T17:09:12.195Z"
+}

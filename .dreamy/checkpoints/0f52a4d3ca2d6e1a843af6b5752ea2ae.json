@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase5-direct",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DebuggerWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DirectQaBuildSetup.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/StartupEditor/ReportSetupTests.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md"
+  ],
+  "sourceFingerprint": "4b1f61c05a2e2fb93a9017b28d55cf1fe10adc50a79f20c97780e42969ccf15b",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Verify DirectQA cancellation and fake states, saved-asset/domain roundtrip and light renders without player builds",
+  "nextAction": "7/7 focused tests passed; real reload and light/dark150% reviewed, original skin/scene restored. Continue build-free Phase6 integration. DPI100 and config-creation/switch matrix remain open.",
+  "updatedAt": "2026-12-01T16:40:07.458Z"
+}

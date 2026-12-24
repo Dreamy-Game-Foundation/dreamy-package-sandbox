@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-runtime-remaining-tabs",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/SceneInspection/SceneTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/ProfilerTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md"
+  ],
+  "sourceFingerprint": "4d0f74f0acd0d54506f6f16ad508efc76f272b92f2f13e0cf6fb4af21b895ce7",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Refine Hierarchy and the remaining Runtime tab layouts using the neutral concept, with portrait and landscape verification.",
+  "nextAction": "Implemented and verified in Unity 6000.4.12f1: 118/118 full PlayMode and 40/40 WorkspaceUiTests after compact header correction. Review saved screenshots. Physical mobile device checks remain pending.",
+  "updatedAt": "2026-11-28T12:05:28.331Z"
+}

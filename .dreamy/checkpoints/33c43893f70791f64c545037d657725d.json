@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase5-editor",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DebuggerWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/StartupEditor/ReportSetupTests.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md"
+  ],
+  "sourceFingerprint": "89e3eeca33c508001d9d9339d1c3bc481effd076c7be73a0d94c3b953cc774c9",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Polish compact Editor General/Reports and group screenshot controls in Layout; verify native bindings without player builds",
+  "nextAction": "General/LocalReports/Layout slice complete;36/36EditMode pass and dark150% renders inspected. Continue remainingPhase5DirectQA visual/cancellation, light100%, save/domain-reload gates. No player build.",
+  "updatedAt": "2026-12-01T16:17:33.379Z"
+}

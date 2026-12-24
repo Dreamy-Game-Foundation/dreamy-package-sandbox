@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-compact-editor-settings",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Editor/DebuggerWindow.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/CHANGELOG.md",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md"
+  ],
+  "sourceFingerprint": "99e5366330b3a12b1e663c48075e9729e6e47ae0a5af5ff43d3b27bf4bc3b584",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Use one compact Settings window with always-visible tabs, project configuration, common settings in General, and an interactive Layout preview. Remove the header logo.",
+  "nextAction": "Compact Settings verified in Unity 6000.4.12f1 Dark at DPI 150%. ReportSetupTests 35/35. Full Editor theme and DPI matrix remains in the redesign plan.",
+  "updatedAt": "2026-11-27T18:04:26.033Z"
+}

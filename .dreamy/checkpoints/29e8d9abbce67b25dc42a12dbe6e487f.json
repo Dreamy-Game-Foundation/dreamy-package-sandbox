@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-ui-redesign-implementation",
+  "status": "active",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Controls/OptionCard.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/ProfilerTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/BugReportTabController.cs"
+  ],
+  "sourceFingerprint": "cd1b8b88649991af588ef9154a8f878130996370ba0bd31bb2822f636689415b",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Implement Runtime UI against the original seven tab concepts, incorporating the approved neutral palette and transparent logo.",
+  "nextAction": "Concept references recovered. Structural corrections pass 118/118 PlayMode plus 1/1 header reflow. Continue visual acceptance for Console toolbar, Hierarchy breadcrumbs and typography against original references.",
+  "updatedAt": "2026-11-28T12:23:17.538Z"
+}

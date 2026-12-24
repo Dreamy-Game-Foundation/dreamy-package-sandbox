@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase3-review",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Controls/OptionCard.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/InfoTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Controls/InfoBlock.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/OptionsTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/PresentationAssets.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Other/CategoryGroup.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md"
+  ],
+  "sourceFingerprint": "ff21ce5017b3a524689cb085e46aeda5a98bcc3c720aa9ebf551a54277617005",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Polish Cheats and System Info against the approved concepts and verify Performance/HUD on the phone Simulator.",
+  "nextAction": "Phase 3 layout done. Slot tests 41/41; reflow/privacy/copy 3/3. Simulator rotation verified. HUD Off and Edit Mode restored. Next: Phase 4 preview/storage and report states; device QA remains open.",
+  "updatedAt": "2026-12-01T14:44:46.935Z"
+}

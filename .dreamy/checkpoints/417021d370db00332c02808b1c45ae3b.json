@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-phase4",
+  "status": "complete",
+  "files": [
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/ScreenshotTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Imported/Presentation/Scripts/UI/Tabs/BugReportTabController.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/ScreenshotModeTests.cs",
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Tests/PlayMode/WorkspaceUiTests.cs"
+  ],
+  "sourceFingerprint": "ec49c43de059bfcf1fd711e58af3e3aa5d6db54f6058001bdd8e1ab5b9ae8efc",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Finish Screenshot and Bug Report responsive UI and actual Simulator review using IvanMurzak MCP2",
+  "nextAction": "Screenshot/reports responsive slice and native Simulator review complete. Resume Phase5EditorGeneral/Reports. Device Gallery/Share, real delivery and remaining Screenshot failure-state images stay open in plan.",
+  "updatedAt": "2026-12-01T16:02:29.902Z"
+}

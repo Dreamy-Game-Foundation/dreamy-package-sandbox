@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "thunderpunch-commit-pull-restart",
+  "status": "complete",
+  "files": [
+    "LocalPackages/com.thunderpunch.debugger-rebrand/Runtime/Engine/ScreenshotTabController.cs",
+    "docs/plans/THUNDERPUNCH_DEBUGGER_UI_REDESIGN.md",
+    "Packages/manifest.json",
+    "Packages/packages-lock.json"
+  ],
+  "sourceFingerprint": "8cbeabf81465a6a4fe54680503a676f24fd5a757e884e912a1d0ddbed722b36e",
+  "requiredCommands": [
+    "validate",
+    "unity"
+  ],
+  "objective": "Commit debugger UI, pull remote main, restart Unity and verify IvanMurzak MCP",
+  "nextAction": "Commit/pull/restart and MCP2 verification completed. Final editor identity/readiness is recorded in phase4-mcp2/final-editor-receipt.json. No push performed; preserve unrelated staged edits.",
+  "updatedAt": "2026-12-01T16:02:29.176Z"
+}

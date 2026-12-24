@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### 2026-12-24 — Stable source versions and remote synchronization
+
+- Promote Dreamy Debugger to 0.3.0 without a prerelease suffix at the user's request; synchronize package/runtime/User-Agent labels and release documentation.
+- Merge remote handoff/design work and MCP extensions; preserve current MCP 2.2.0 binaries/generated skills and verified UI/font snapshot. Advance ThunderPunch to the remote-published revision.
+- Prepare source tags UI v1.3.0 and Debugger v0.3.0 and push package branches before the parent project. Preserve the recorded device/performance and UI PlayMode verification gaps.
+
 ### 2026-12-24 — UI feedback, package versions and sandbox snapshot
 
 - Prepare Dreamy UI 1.3.0 with nine visual-only feedback presets, default library/customization/reset, unscaled lifecycle handling, ScrollRect drag cancellation and global Reduce Motion. Use SoftPress for new assignments in the sandbox; preserve existing presets and Button callbacks.
